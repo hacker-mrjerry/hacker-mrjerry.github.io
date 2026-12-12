@@ -1,0 +1,878 @@
+[
+ {
+  "file": "programs/dsa/d01_insert_an_element_at_a_given_position_in_an_a.py",
+  "label": "DSA 1",
+  "question": "Write a python code to insert element at a given position in array.",
+  "code": "# DSA Program 1: Insert an element at a given position in an array\narr = [10, 20, 30, 40]\npos = 2          # insert at index 2\nval = 25\narr.append(0)    # make room at the end\nfor i in range(len(arr) - 1, pos, -1):\n    arr[i] = arr[i - 1]   # shift items one step to the right\narr[pos] = val\nprint(arr)       # [10, 20, 25, 30, 40]\n"
+ },
+ {
+  "file": "programs/dsa/d02_binary_search_tree_bst_preorder_traversal.py",
+  "label": "DSA 2",
+  "question": "Write a program to implement binary search tree traversal operation- Preorder",
+  "code": "# DSA Program 2: Binary Search Tree (BST): Preorder traversal\nclass Node:\n    def __init__(self, value):\n        self.value = value\n        self.left = None\n        self.right = None\n\ndef insert(root, value):\n    if root is None:\n        return Node(value)\n    if value < root.value:\n        root.left = insert(root.left, value)\n    else:\n        root.right = insert(root.right, value)\n    return root\n\ndef preorder(root):\n    if root is not None:\n        print(root.value, end=\" \")   # 1. visit root\n        preorder(root.left)           # 2. go left\n        preorder(root.right)          # 3. go right\n\nroot = None\nfor v in [50, 30, 70, 20, 40, 60, 80]:\n    root = insert(root, v)\npreorder(root)\n"
+ },
+ {
+  "file": "programs/dsa/d03_bst_preorder_repeated_in_the_sheet.py",
+  "label": "DSA 3",
+  "question": "Write a program to implement binary search tree traversal operation- Preorder",
+  "code": "# DSA Program 3: BST Preorder (repeated in the sheet)\n# Your sheet lists the Preorder question twice.\n# Use exactly the same code as Program 2.\n# If your teacher meant Inorder or Postorder, see Programs 54 and 55.\n"
+ },
+ {
+  "file": "programs/dsa/d04_sum_of_all_odd_numbers_in_an_array.py",
+  "label": "DSA 4",
+  "question": "Write a python code to find the sum of all odd numbers in an array.",
+  "code": "# DSA Program 4: Sum of all odd numbers in an array\narr = [3, 8, 5, 12, 7]\ntotal = 0\nfor x in arr:\n    if x % 2 != 0:\n        total = total + x\nprint(\"Sum of odd numbers =\", total)   # 3 + 5 + 7 = 15\n"
+ },
+ {
+  "file": "programs/dsa/d05_average_and_minimum_of_an_array.py",
+  "label": "DSA 5",
+  "question": "Write a python code to find the average, and min number from from array.",
+  "code": "# DSA Program 5: Average and minimum of an array\narr = [4, 9, 2, 7]\ntotal = 0\nsmallest = arr[0]\nfor x in arr:\n    total = total + x\n    if x < smallest:\n        smallest = x\naverage = total / len(arr)\nprint(\"Average =\", average)     # 22 / 4 = 5.5\nprint(\"Minimum =\", smallest)    # 2\n"
+ },
+ {
+  "file": "programs/dsa/d06_common_elements_of_two_arrays.py",
+  "label": "DSA 6",
+  "question": "Write a Program to find common elements from 2 arrays.",
+  "code": "# DSA Program 6: Common elements of two arrays\na = [1, 2, 3, 4, 5]\nb = [4, 5, 6, 7]\ncommon = []\nfor x in a:\n    if x in b and x not in common:\n        common.append(x)\nprint(\"Common elements:\", common)    # [4, 5]\n"
+ },
+ {
+  "file": "programs/dsa/d07_maximum_element_and_sum_of_odd_numbers.py",
+  "label": "DSA 7",
+  "question": "Write a python code to find the maximum element and print the sum of odd numbers.",
+  "code": "# DSA Program 7: Maximum element and sum of odd numbers\narr = [3, 8, 5, 12, 7]\nmaximum = arr[0]\nodd_sum = 0\nfor x in arr:\n    if x > maximum:\n        maximum = x\n    if x % 2 != 0:\n        odd_sum = odd_sum + x\nprint(\"Maximum =\", maximum)           # 12\nprint(\"Sum of odd numbers =\", odd_sum)  # 15\n"
+ },
+ {
+  "file": "programs/dsa/d08_fibonacci_series_of_5_numbers_using_an_array.py",
+  "label": "DSA 8",
+  "question": "Write a python code to generate Fibonacci series up to 5 number using array elements.",
+  "code": "# DSA Program 8: Fibonacci series of 5 numbers using an array\nfib = [0, 1]\nfor i in range(2, 5):\n    fib.append(fib[i - 1] + fib[i - 2])\nprint(fib)     # [0, 1, 1, 2, 3]\n"
+ },
+ {
+  "file": "programs/dsa/d09_reverse_an_array.py",
+  "label": "DSA 9",
+  "question": "Write a program to reverse the array",
+  "code": "# DSA Program 9: Reverse an array\narr = [1, 2, 3, 4, 5]\nleft = 0\nright = len(arr) - 1\nwhile left < right:\n    arr[left], arr[right] = arr[right], arr[left]\n    left = left + 1\n    right = right - 1\nprint(arr)     # [5, 4, 3, 2, 1]\n"
+ },
+ {
+  "file": "programs/dsa/d10_transpose_of_a_matrix_rows_become_columns.py",
+  "label": "DSA 10",
+  "question": "Write a python code to find the transpose of a matrix.",
+  "code": "# DSA Program 10: Transpose of a matrix (rows become columns)\nm = [[1, 2, 3],\n     [4, 5, 6]]\nrows = len(m)\ncols = len(m[0])\nt = [[0] * rows for _ in range(cols)]\nfor i in range(rows):\n    for j in range(cols):\n        t[j][i] = m[i][j]\nprint(t)      # [[1, 4], [2, 5], [3, 6]]\n"
+ },
+ {
+  "file": "programs/dsa/d11_insert_elements_at_the_last_position_of_a_sin.py",
+  "label": "DSA 11",
+  "question": "Write a program to insert elements at the last position of the linked list.",
+  "code": "# DSA Program 11: Insert elements at the last position of a singly linked list\nclass Node:\n    def __init__(self, data):\n        self.data = data\n        self.next = None\n\nclass LinkedList:\n    def __init__(self):\n        self.head = None\n\n    def insert_last(self, data):\n        new_node = Node(data)\n        if self.head is None:\n            self.head = new_node\n            return\n        temp = self.head\n        while temp.next is not None:\n            temp = temp.next\n        temp.next = new_node\n\n    def display(self):\n        temp = self.head\n        while temp is not None:\n            print(temp.data, end=\" -> \")\n            temp = temp.next\n        print(\"None\")\n\nL = LinkedList()\nfor v in [10, 20, 30]:\n    L.insert_last(v)\nL.display()\n"
+ },
+ {
+  "file": "programs/dsa/d12_sum_of_alternate_nodes_in_a_doubly_linked_lis.py",
+  "label": "DSA 12",
+  "question": "Write a program to print sum of alternate node elements in doubly linked list.",
+  "code": "# DSA Program 12: Sum of alternate nodes in a doubly linked list\nclass Node:\n    def __init__(self, data):\n        self.data = data\n        self.prev = None\n        self.next = None\n\ndef build(values):\n    head = None\n    last = None\n    for v in values:\n        n = Node(v)\n        if head is None:\n            head = n\n        else:\n            last.next = n\n            n.prev = last\n        last = n\n    return head\n\ndef alternate_sum(head):\n    total = 0\n    temp = head\n    position = 1\n    while temp is not None:\n        if position % 2 == 1:\n            total = total + temp.data\n        temp = temp.next\n        position = position + 1\n    return total\n\nhead = build([1, 2, 3, 4, 5])\nprint(\"Sum of alternate nodes:\", alternate_sum(head))   # 1 + 3 + 5 = 9\n"
+ },
+ {
+  "file": "programs/dsa/d13_reverse_the_nodes_of_a_linked_list.py",
+  "label": "DSA 13",
+  "question": "Write a program to reverse the nodes of a linked list.",
+  "code": "# DSA Program 13: Reverse the nodes of a linked list\nclass Node:\n    def __init__(self, data):\n        self.data = data\n        self.next = None\n\ndef build(values):\n    head = None\n    for v in reversed(values):\n        n = Node(v)\n        n.next = head\n        head = n\n    return head\n\ndef reverse(head):\n    prev = None\n    current = head\n    while current is not None:\n        nxt = current.next\n        current.next = prev\n        prev = current\n        current = nxt\n    return prev\n\ndef show(head):\n    temp = head\n    while temp is not None:\n        print(temp.data, end=\" -> \")\n        temp = temp.next\n    print(\"None\")\n\nhead = build([1, 2, 3, 4])\nshow(head)\nhead = reverse(head)\nshow(head)\n"
+ },
+ {
+  "file": "programs/dsa/d14_delete_nodes_whose_values_add_up_to_zero_nega.py",
+  "label": "DSA 14",
+  "question": "Write a program to delete element from linked list whose sum is equal to zero (consider negative numbers also in LL).",
+  "code": "# DSA Program 14: Delete nodes whose values add up to zero (negatives allowed)\nclass Node:\n    def __init__(self, data):\n        self.data = data\n        self.next = None\n\ndef build(values):\n    head = None\n    for v in reversed(values):\n        n = Node(v)\n        n.next = head\n        head = n\n    return head\n\ndef to_list(head):\n    out = []\n    while head is not None:\n        out.append(head.data)\n        head = head.next\n    return out\n\ndef remove_zero_sum(values):\n    result = list(values)\n    found = True\n    while found:\n        found = False\n        for i in range(len(result)):\n            total = 0\n            for j in range(i, len(result)):\n                total = total + result[j]\n                if total == 0:\n                    result = result[:i] + result[j + 1:]\n                    found = True\n                    break\n            if found:\n                break\n    return result\n\nhead = build([3, 4, -7, 5, -6, 6])\nhead = build(remove_zero_sum(to_list(head)))\ntemp = head\nwhile temp is not None:\n    print(temp.data, end=\" -> \")\n    temp = temp.next\nprint(\"None\")\n"
+ },
+ {
+  "file": "programs/dsa/d15_count_the_number_of_nodes_in_a_singly_linked.py",
+  "label": "DSA 15",
+  "question": "Write a program to count number of nodes in singly linked list.",
+  "code": "# DSA Program 15: Count the number of nodes in a singly linked list\nclass Node:\n    def __init__(self, data):\n        self.data = data\n        self.next = None\n\ndef build(values):\n    head = None\n    for v in reversed(values):\n        n = Node(v)\n        n.next = head\n        head = n\n    return head\n\nhead = build([10, 20, 30, 40])\ncount = 0\ntemp = head\nwhile temp is not None:\n    count = count + 1\n    temp = temp.next\nprint(\"Number of nodes:\", count)     # 4\n"
+ },
+ {
+  "file": "programs/dsa/d16_merge_two_sorted_singly_linked_lists.py",
+  "label": "DSA 16",
+  "question": "Write a program to Merge Two Sorted Linked Lists",
+  "code": "# DSA Program 16: Merge two sorted singly linked lists\nclass Node:\n    def __init__(self, data):\n        self.data = data\n        self.next = None\n\ndef build(values):\n    head = None\n    for v in reversed(values):\n        n = Node(v)\n        n.next = head\n        head = n\n    return head\n\ndef merge(a, b):\n    dummy = Node(0)\n    tail = dummy\n    while a is not None and b is not None:\n        if a.data <= b.data:\n            tail.next = a\n            a = a.next\n        else:\n            tail.next = b\n            b = b.next\n        tail = tail.next\n    if a is not None:\n        tail.next = a\n    else:\n        tail.next = b\n    return dummy.next\n\ndef show(head):\n    temp = head\n    while temp is not None:\n        print(temp.data, end=\" -> \")\n        temp = temp.next\n    print(\"None\")\n\nshow(merge(build([1, 4, 7]), build([2, 3, 8, 9])))\n"
+ },
+ {
+  "file": "programs/dsa/d17_merge_two_sorted_doubly_linked_lists.py",
+  "label": "DSA 17",
+  "question": "Write a program to Merge Two Sorted Doubly Linked Lists",
+  "code": "# DSA Program 17: Merge two sorted doubly linked lists\nclass Node:\n    def __init__(self, data):\n        self.data = data\n        self.prev = None\n        self.next = None\n\ndef build(values):\n    head = None\n    last = None\n    for v in values:\n        n = Node(v)\n        if head is None:\n            head = n\n        else:\n            last.next = n\n            n.prev = last\n        last = n\n    return head\n\ndef merge(a, b):\n    dummy = Node(0)\n    tail = dummy\n    while a is not None and b is not None:\n        if a.data <= b.data:\n            pick = a\n            a = a.next\n        else:\n            pick = b\n            b = b.next\n        tail.next = pick\n        pick.prev = tail\n        tail = pick\n    rest = a if a is not None else b\n    tail.next = rest\n    if rest is not None:\n        rest.prev = tail\n    head = dummy.next\n    if head is not None:\n        head.prev = None\n    return head\n\ndef show(head):\n    temp = head\n    while temp is not None:\n        print(temp.data, end=\" <-> \")\n        temp = temp.next\n    print(\"None\")\n\nshow(merge(build([1, 4, 7]), build([2, 3, 8])))\n"
+ },
+ {
+  "file": "programs/dsa/d18_stack_using_an_array_with_push_and_pop.py",
+  "label": "DSA 18",
+  "question": "Write a program to implement stack using Array with PUSH, POP operations",
+  "code": "# DSA Program 18: Stack using an array with PUSH and POP\nclass Stack:\n    def __init__(self):\n        self.items = []\n\n    def push(self, x):\n        self.items.append(x)\n        print(x, \"pushed\")\n\n    def pop(self):\n        if len(self.items) == 0:\n            print(\"Stack is empty\")\n            return None\n        top = self.items.pop()\n        print(top, \"popped\")\n        return top\n\ns = Stack()\ns.push(10)\ns.push(20)\ns.push(30)\ns.pop()\nprint(\"Stack now:\", s.items)\n"
+ },
+ {
+  "file": "programs/dsa/d19_linear_queue_using_a_linked_list.py",
+  "label": "DSA 19",
+  "question": "Write a Program to Implement Linear Queue using linked list.",
+  "code": "# DSA Program 19: Linear queue using a linked list\nclass Node:\n    def __init__(self, data):\n        self.data = data\n        self.next = None\n\nclass Queue:\n    def __init__(self):\n        self.front = None\n        self.rear = None\n\n    def enqueue(self, data):\n        n = Node(data)\n        if self.rear is None:\n            self.front = n\n            self.rear = n\n        else:\n            self.rear.next = n\n            self.rear = n\n\n    def dequeue(self):\n        if self.front is None:\n            print(\"Queue is empty\")\n            return None\n        data = self.front.data\n        self.front = self.front.next\n        if self.front is None:\n            self.rear = None\n        return data\n\nq = Queue()\nq.enqueue(5)\nq.enqueue(8)\nq.enqueue(9)\nprint(\"Removed:\", q.dequeue())   # 5\n"
+ },
+ {
+  "file": "programs/dsa/d20_priority_queue_smaller_number_more_important.py",
+  "label": "DSA 20",
+  "question": "Write a Program to Implement Priority Queue",
+  "code": "# DSA Program 20: Priority queue (smaller number = more important)\nclass PriorityQueue:\n    def __init__(self):\n        self.items = []\n\n    def insert(self, data, priority):\n        self.items.append((priority, data))\n\n    def remove(self):\n        if len(self.items) == 0:\n            print(\"Queue is empty\")\n            return None\n        best = self.items[0]\n        for item in self.items:\n            if item[0] < best[0]:\n                best = item\n        self.items.remove(best)\n        return best[1]\n\npq = PriorityQueue()\npq.insert(\"Fever\", 2)\npq.insert(\"Cold\", 5)\npq.insert(\"Accident\", 1)\nprint(pq.remove())   # Accident (priority 1 is the most urgent)\nprint(pq.remove())   # Fever\n"
+ },
+ {
+  "file": "programs/dsa/d21_reverse_a_string_using_a_stack.py",
+  "label": "DSA 21",
+  "question": "Write a Program to reverse a string using stack.",
+  "code": "# DSA Program 21: Reverse a string using a stack\ntext = \"hello\"\nstack = []\nfor ch in text:\n    stack.append(ch)          # push every letter\nreversed_text = \"\"\nwhile len(stack) > 0:\n    reversed_text = reversed_text + stack.pop()   # pop gives the last letter first\nprint(reversed_text)          # olleh\n"
+ },
+ {
+  "file": "programs/dsa/d22_convert_infix_expression_to_postfix.py",
+  "label": "DSA 22",
+  "question": "Write a program to convert infix expression into postfix expression.",
+  "code": "# DSA Program 22: Convert infix expression to postfix\ndef precedence(op):\n    if op in \"+-\":\n        return 1\n    if op in \"*/\":\n        return 2\n    return 0\n\ndef infix_to_postfix(expr):\n    stack = []\n    output = []\n    for ch in expr:\n        if ch.isalnum():\n            output.append(ch)\n        elif ch == \"(\":\n            stack.append(ch)\n        elif ch == \")\":\n            while len(stack) > 0 and stack[-1] != \"(\":\n                output.append(stack.pop())\n            stack.pop()\n        else:\n            while len(stack) > 0 and stack[-1] != \"(\" and precedence(stack[-1]) >= precedence(ch):\n                output.append(stack.pop())\n            stack.append(ch)\n    while len(stack) > 0:\n        output.append(stack.pop())\n    return \"\".join(output)\n\nprint(infix_to_postfix(\"a+b*c\"))     # abc*+\nprint(infix_to_postfix(\"(a+b)*c\"))   # ab+c*\n"
+ },
+ {
+  "file": "programs/dsa/d23_binary_search_tree_create_insert_and_delete.py",
+  "label": "DSA 23",
+  "question": "Write a program to create a binary search tree, insert, and delete an element from binary search tree.",
+  "code": "# DSA Program 23: Binary Search Tree: create, insert and delete\nclass Node:\n    def __init__(self, value):\n        self.value = value\n        self.left = None\n        self.right = None\n\ndef insert(root, value):\n    if root is None:\n        return Node(value)\n    if value < root.value:\n        root.left = insert(root.left, value)\n    else:\n        root.right = insert(root.right, value)\n    return root\n\ndef find_min(node):\n    while node.left is not None:\n        node = node.left\n    return node\n\ndef delete(root, key):\n    if root is None:\n        return None\n    if key < root.value:\n        root.left = delete(root.left, key)\n    elif key > root.value:\n        root.right = delete(root.right, key)\n    else:\n        if root.left is None:\n            return root.right\n        if root.right is None:\n            return root.left\n        smallest = find_min(root.right)\n        root.value = smallest.value\n        root.right = delete(root.right, smallest.value)\n    return root\n\ndef inorder(root):\n    if root is not None:\n        inorder(root.left)\n        print(root.value, end=\" \")\n        inorder(root.right)\n\nroot = None\nfor v in [50, 30, 70, 20, 40, 60, 80]:\n    root = insert(root, v)\nroot = delete(root, 20)     # delete a leaf\ninorder(root)               # 30 40 50 60 70 80\n"
+ },
+ {
+  "file": "programs/dsa/d24_count_the_total_number_of_nodes_in_a_binary_t.py",
+  "label": "DSA 24",
+  "question": "Write a program Count the total number of nodes in a binary tree.",
+  "code": "# DSA Program 24: Count the total number of nodes in a binary tree\nclass Node:\n    def __init__(self, value):\n        self.value = value\n        self.left = None\n        self.right = None\n\ndef count_nodes(root):\n    if root is None:\n        return 0\n    return 1 + count_nodes(root.left) + count_nodes(root.right)\n\nroot = Node(1)\nroot.left = Node(2)\nroot.right = Node(3)\nroot.left.left = Node(4)\nprint(\"Total nodes:\", count_nodes(root))    # 4\n"
+ },
+ {
+  "file": "programs/dsa/d25_build_an_expression_tree_from_postfix.py",
+  "label": "DSA 25",
+  "question": "Write a program Construct an Expression Tree from postfix expression",
+  "code": "# DSA Program 25: Build an expression tree from postfix\nclass Node:\n    def __init__(self, value):\n        self.value = value\n        self.left = None\n        self.right = None\n\ndef build_tree(postfix):\n    stack = []\n    for ch in postfix:\n        node = Node(ch)\n        if ch.isalnum():\n            stack.append(node)\n        else:\n            node.right = stack.pop()\n            node.left = stack.pop()\n            stack.append(node)\n    return stack.pop()\n\ndef show_infix(root):\n    if root.left is None and root.right is None:\n        return root.value\n    return \"(\" + show_infix(root.left) + root.value + show_infix(root.right) + \")\"\n\ntree = build_tree(\"ab+cd*-\")\nprint(show_infix(tree))     # ((a+b)-(c*d))\n"
+ },
+ {
+  "file": "programs/dsa/d26_graph_using_an_adjacency_list.py",
+  "label": "DSA 26",
+  "question": "Write a program to implement Graph using adjacency list",
+  "code": "# DSA Program 26: Graph using an adjacency list\ngraph = {}\n\ndef add_edge(u, v):\n    graph.setdefault(u, []).append(v)\n    graph.setdefault(v, []).append(u)\n\nadd_edge(0, 1)\nadd_edge(0, 2)\nadd_edge(1, 2)\nadd_edge(2, 3)\n\nfor vertex in graph:\n    print(vertex, \"->\", graph[vertex])\n"
+ },
+ {
+  "file": "programs/dsa/d27_bfs_traversal_of_a_graph.py",
+  "label": "DSA 27",
+  "question": "Write a program to perform following graph traversal operations: BFS Traversal",
+  "code": "# DSA Program 27: BFS traversal of a graph\nfrom collections import deque\n\ngraph = {0: [1, 2], 1: [0, 2], 2: [0, 1, 3], 3: [2]}\n\ndef bfs(start):\n    visited = [start]\n    queue = deque([start])\n    while len(queue) > 0:\n        node = queue.popleft()\n        for nb in graph[node]:\n            if nb not in visited:\n                visited.append(nb)\n                queue.append(nb)\n    return visited\n\nprint(\"BFS order:\", bfs(0))     # [0, 1, 2, 3]\n"
+ },
+ {
+  "file": "programs/dsa/d28_check_if_an_undirected_graph_has_a_cycle.py",
+  "label": "DSA 28",
+  "question": "Given an undirected graph with V vertices and E edges, write a program to check whether it contains any cycle or not.",
+  "code": "# DSA Program 28: Check if an undirected graph has a cycle\ndef has_cycle(graph):\n    visited = set()\n\n    def dfs(node, parent):\n        visited.add(node)\n        for nb in graph[node]:\n            if nb not in visited:\n                if dfs(nb, node):\n                    return True\n            elif nb != parent:\n                return True\n        return False\n\n    for start in graph:\n        if start not in visited:\n            if dfs(start, -1):\n                return True\n    return False\n\nline = {0: [1], 1: [0, 2], 2: [1]}\ntriangle = {0: [1, 2], 1: [0, 2], 2: [0, 1]}\nprint(has_cycle(line))       # False\nprint(has_cycle(triangle))   # True\n"
+ },
+ {
+  "file": "programs/dsa/d29_bubble_sort.py",
+  "label": "DSA 29",
+  "question": "Write a python program to sort an array using Bubble Sort Algorithm",
+  "code": "# DSA Program 29: Bubble Sort\narr = [64, 34, 25, 12, 22]\nn = len(arr)\nfor i in range(n - 1):\n    for j in range(n - 1 - i):\n        if arr[j] > arr[j + 1]:\n            arr[j], arr[j + 1] = arr[j + 1], arr[j]\nprint(arr)      # [12, 22, 25, 34, 64]\n"
+ },
+ {
+  "file": "programs/dsa/d30_quick_sort.py",
+  "label": "DSA 30",
+  "question": "Write a python program to sort an array using Quick Sort Algorithm.",
+  "code": "# DSA Program 30: Quick Sort\ndef quick_sort(arr):\n    if len(arr) <= 1:\n        return arr\n    pivot = arr[-1]\n    smaller = [x for x in arr[:-1] if x <= pivot]\n    bigger = [x for x in arr[:-1] if x > pivot]\n    return quick_sort(smaller) + [pivot] + quick_sort(bigger)\n\nprint(quick_sort([10, 7, 8, 9, 1, 5]))   # [1, 5, 7, 8, 9, 10]\n"
+ },
+ {
+  "file": "programs/dsa/d31_count_elements_in_an_array_and_sum_them.py",
+  "label": "DSA 31",
+  "question": "Write a program to count elements in array and print the sum of array element",
+  "code": "# DSA Program 31: Count elements in an array and sum them\narr = [4, 7, 1, 9]\ncount = 0\ntotal = 0\nfor x in arr:\n    count = count + 1\n    total = total + x\nprint(\"Count =\", count)\nprint(\"Sum =\", total)     # 4 and 21\n"
+ },
+ {
+  "file": "programs/dsa/d32_frequency_of_each_element_in_an_array.py",
+  "label": "DSA 32",
+  "question": "Write a python code to count frequency of each element in the array.",
+  "code": "# DSA Program 32: Frequency of each element in an array\narr = [1, 2, 2, 3, 1, 2]\nfreq = {}\nfor x in arr:\n    freq[x] = freq.get(x, 0) + 1\nfor key, value in freq.items():\n    print(key, \"appears\", value, \"times\")\n"
+ },
+ {
+  "file": "programs/dsa/d33_merge_two_arrays_into_one.py",
+  "label": "DSA 33",
+  "question": "Write a python code to merge two arrays into one.",
+  "code": "# DSA Program 33: Merge two arrays into one\na = [1, 2, 3]\nb = [4, 5]\nmerged = []\nfor x in a:\n    merged.append(x)\nfor x in b:\n    merged.append(x)\nprint(merged)     # [1, 2, 3, 4, 5]\n"
+ },
+ {
+  "file": "programs/dsa/d34_find_duplicate_elements_in_an_array.py",
+  "label": "DSA 34",
+  "question": "Write a python code to find duplicate elements in an array",
+  "code": "# DSA Program 34: Find duplicate elements in an array\narr = [1, 3, 2, 3, 4, 1]\nseen = set()\ndups = []\nfor x in arr:\n    if x in seen and x not in dups:\n        dups.append(x)\n    seen.add(x)\nprint(\"Duplicates:\", dups)     # [3, 1]\n"
+ },
+ {
+  "file": "programs/dsa/d35_matrix_multiplication.py",
+  "label": "DSA 35",
+  "question": "Write a python code for matrix multiplication.",
+  "code": "# DSA Program 35: Matrix multiplication\nA = [[1, 2],\n     [3, 4]]\nB = [[5, 6],\n     [7, 8]]\nn = 2\nC = [[0] * n for _ in range(n)]\nfor i in range(n):\n    for j in range(n):\n        for k in range(n):\n            C[i][j] = C[i][j] + A[i][k] * B[k][j]\nprint(C)     # [[19, 22], [43, 50]]\n"
+ },
+ {
+  "file": "programs/dsa/d36_matrix_addition.py",
+  "label": "DSA 36",
+  "question": "Write a python code for matrix addition.",
+  "code": "# DSA Program 36: Matrix addition\nA = [[1, 2],\n     [3, 4]]\nB = [[5, 6],\n     [7, 8]]\nrows = len(A)\ncols = len(A[0])\nC = [[A[i][j] + B[i][j] for j in range(cols)] for i in range(rows)]\nprint(C)     # [[6, 8], [10, 12]]\n"
+ },
+ {
+  "file": "programs/dsa/d37_matrix_subtraction.py",
+  "label": "DSA 37",
+  "question": "Write a python code for matrix subtraction.",
+  "code": "# DSA Program 37: Matrix subtraction\nA = [[1, 2],\n     [3, 4]]\nB = [[5, 6],\n     [7, 8]]\nrows = len(A)\ncols = len(A[0])\nC = [[A[i][j] - B[i][j] for j in range(cols)] for i in range(rows)]\nprint(C)     # [[-4, -4], [-4, -4]]\n"
+ },
+ {
+  "file": "programs/dsa/d38_sum_of_diagonal_elements.py",
+  "label": "DSA 38",
+  "question": "Write a python code to find the sum of diagonal elements.",
+  "code": "# DSA Program 38: Sum of diagonal elements\nm = [[1, 2, 3],\n     [4, 5, 6],\n     [7, 8, 9]]\ntotal = 0\nfor i in range(len(m)):\n    total = total + m[i][i]\nprint(\"Diagonal sum =\", total)     # 1 + 5 + 9 = 15\n"
+ },
+ {
+  "file": "programs/dsa/d39_merge_sort.py",
+  "label": "DSA 39",
+  "question": "Write a python program to sort an array using Merge Sort Algorithm.",
+  "code": "# DSA Program 39: Merge Sort\ndef merge(left, right):\n    result = []\n    i = 0\n    j = 0\n    while i < len(left) and j < len(right):\n        if left[i] <= right[j]:\n            result.append(left[i])\n            i = i + 1\n        else:\n            result.append(right[j])\n            j = j + 1\n    result.extend(left[i:])\n    result.extend(right[j:])\n    return result\n\ndef merge_sort(arr):\n    if len(arr) <= 1:\n        return arr\n    mid = len(arr) // 2\n    left = merge_sort(arr[:mid])\n    right = merge_sort(arr[mid:])\n    return merge(left, right)\n\nprint(merge_sort([38, 27, 43, 3, 9, 82, 10]))\n"
+ },
+ {
+  "file": "programs/dsa/d40_linear_search.py",
+  "label": "DSA 40",
+  "question": "Write a python program to search and element using Linear Search Algorithm",
+  "code": "# DSA Program 40: Linear Search\narr = [5, 8, 1, 9, 3]\ntarget = int(input(\"Enter number to find: \"))\nposition = -1\nfor i in range(len(arr)):\n    if arr[i] == target:\n        position = i\n        break\nif position == -1:\n    print(\"Not found\")\nelse:\n    print(\"Found at index\", position)\n"
+ },
+ {
+  "file": "programs/dsa/d41_in_degree_and_out_degree_of_all_vertices_dire.py",
+  "label": "DSA 41",
+  "question": "Write a program to Find in-degree and out-degree of all vertices",
+  "code": "# DSA Program 41: In-degree and out-degree of all vertices (directed graph)\nedges = [(0, 1), (0, 2), (1, 2), (2, 0), (2, 3)]\nvertices = [0, 1, 2, 3]\nin_deg = {v: 0 for v in vertices}\nout_deg = {v: 0 for v in vertices}\nfor u, v in edges:\n    out_deg[u] = out_deg[u] + 1\n    in_deg[v] = in_deg[v] + 1\nfor v in vertices:\n    print(\"Vertex\", v, \"in =\", in_deg[v], \"out =\", out_deg[v])\n"
+ },
+ {
+  "file": "programs/dsa/d42_reverse_the_elements_of_a_singly_linked_list.py",
+  "label": "DSA 42",
+  "question": "Write a program to reverse the singly linked list elements.",
+  "code": "# DSA Program 42: Reverse the elements of a singly linked list\nclass Node:\n    def __init__(self, data):\n        self.data = data\n        self.next = None\n\ndef build(values):\n    head = None\n    for v in reversed(values):\n        n = Node(v)\n        n.next = head\n        head = n\n    return head\n\ndef show(head):\n    temp = head\n    while temp is not None:\n        print(temp.data, end=\" -> \")\n        temp = temp.next\n    print(\"None\")\n\nhead = build([1, 2, 3, 4])\nvalues = []\ntemp = head\nwhile temp is not None:\n    values.append(temp.data)\n    temp = temp.next\nreversed_values = []\ni = len(values) - 1\nwhile i >= 0:\n    reversed_values.append(values[i])\n    i = i - 1\nhead = build(reversed_values)\nshow(head)\n"
+ },
+ {
+  "file": "programs/dsa/d43_delete_a_node_from_the_beginning_of_a_singly.py",
+  "label": "DSA 43",
+  "question": "Write a program to delete node from beginning in singly linked list.",
+  "code": "# DSA Program 43: Delete a node from the beginning of a singly linked list\nclass Node:\n    def __init__(self, data):\n        self.data = data\n        self.next = None\n\ndef build(values):\n    head = None\n    for v in reversed(values):\n        n = Node(v)\n        n.next = head\n        head = n\n    return head\n\ndef show(head):\n    temp = head\n    while temp is not None:\n        print(temp.data, end=\" -> \")\n        temp = temp.next\n    print(\"None\")\n\ndef delete_beginning(head):\n    if head is None:\n        print(\"List is empty\")\n        return None\n    print(\"Deleted:\", head.data)\n    return head.next\n\nhead = build([10, 20, 30])\nhead = delete_beginning(head)\nshow(head)\n"
+ },
+ {
+  "file": "programs/dsa/d44_create_a_doubly_linked_list_and_count_its_ele.py",
+  "label": "DSA 44",
+  "question": "Write a program to create doubly link list and return the count of elements.",
+  "code": "# DSA Program 44: Create a doubly linked list and count its elements\nclass DNode:\n    def __init__(self, data):\n        self.data = data\n        self.prev = None\n        self.next = None\n\ndef build_dll(values):\n    head = None\n    last = None\n    for v in values:\n        n = DNode(v)\n        if head is None:\n            head = n\n        else:\n            last.next = n\n            n.prev = last\n        last = n\n    return head\n\ndef show_dll(head):\n    temp = head\n    while temp is not None:\n        print(temp.data, end=\" <-> \")\n        temp = temp.next\n    print(\"None\")\n\ndef count_dll(head):\n    count = 0\n    temp = head\n    while temp is not None:\n        count = count + 1\n        temp = temp.next\n    return count\n\nhead = build_dll([5, 10, 15, 20])\nshow_dll(head)\nprint(\"Count =\", count_dll(head))     # 4\n"
+ },
+ {
+  "file": "programs/dsa/d45_search_a_value_in_a_doubly_linked_list_and_re.py",
+  "label": "DSA 45",
+  "question": "Write a program to create a doubly linked list and search a value in it and return its position.",
+  "code": "# DSA Program 45: Search a value in a doubly linked list and return its position\nclass DNode:\n    def __init__(self, data):\n        self.data = data\n        self.prev = None\n        self.next = None\n\ndef build_dll(values):\n    head = None\n    last = None\n    for v in values:\n        n = DNode(v)\n        if head is None:\n            head = n\n        else:\n            last.next = n\n            n.prev = last\n        last = n\n    return head\n\ndef show_dll(head):\n    temp = head\n    while temp is not None:\n        print(temp.data, end=\" <-> \")\n        temp = temp.next\n    print(\"None\")\n\ndef search(head, key):\n    temp = head\n    position = 1\n    while temp is not None:\n        if temp.data == key:\n            return position\n        temp = temp.next\n        position = position + 1\n    return -1\n\nhead = build_dll([5, 10, 15, 20])\nprint(\"Position of 15 =\", search(head, 15))    # 3\nprint(\"Position of 99 =\", search(head, 99))    # -1 means not found\n"
+ },
+ {
+  "file": "programs/dsa/d46_insertion_and_deletion_in_a_singly_linked_lis.py",
+  "label": "DSA 46",
+  "question": "Write a program for Insertion and Deletion in Singly Linked List",
+  "code": "# DSA Program 46: Insertion and deletion in a singly linked list\nclass Node:\n    def __init__(self, data):\n        self.data = data\n        self.next = None\n\nclass LinkedList:\n    def __init__(self):\n        self.head = None\n\n    def insert_end(self, data):\n        new_node = Node(data)\n        if self.head is None:\n            self.head = new_node\n            return\n        temp = self.head\n        while temp.next is not None:\n            temp = temp.next\n        temp.next = new_node\n\n    def delete_value(self, key):\n        if self.head is None:\n            print(\"List is empty\")\n            return\n        if self.head.data == key:\n            self.head = self.head.next\n            return\n        temp = self.head\n        while temp.next is not None and temp.next.data != key:\n            temp = temp.next\n        if temp.next is None:\n            print(\"Value not found\")\n        else:\n            temp.next = temp.next.next\n\n    def display(self):\n        temp = self.head\n        while temp is not None:\n            print(temp.data, end=\" -> \")\n            temp = temp.next\n        print(\"None\")\n\nL = LinkedList()\nfor v in [10, 20, 30, 40]:\n    L.insert_end(v)\nL.delete_value(20)\nL.display()          # 10 -> 30 -> 40 -> None\n"
+ },
+ {
+  "file": "programs/dsa/d47_insert_a_node_at_a_specific_position_in_a_sin.py",
+  "label": "DSA 47",
+  "question": "Write a program to Insert at Specific Position",
+  "code": "# DSA Program 47: Insert a node at a specific position in a singly linked list\nclass Node:\n    def __init__(self, data):\n        self.data = data\n        self.next = None\n\ndef build(values):\n    head = None\n    for v in reversed(values):\n        n = Node(v)\n        n.next = head\n        head = n\n    return head\n\ndef show(head):\n    temp = head\n    while temp is not None:\n        print(temp.data, end=\" -> \")\n        temp = temp.next\n    print(\"None\")\n\ndef insert_at(head, pos, data):\n    new_node = Node(data)\n    if pos == 1:\n        new_node.next = head\n        return new_node\n    temp = head\n    for _ in range(pos - 2):\n        if temp is None:\n            break\n        temp = temp.next\n    if temp is None:\n        print(\"Position out of range\")\n        return head\n    new_node.next = temp.next\n    temp.next = new_node\n    return head\n\nhead = build([10, 20, 40])\nhead = insert_at(head, 3, 30)     # position 3 (1 = first)\nshow(head)                        # 10 -> 20 -> 30 -> 40 -> None\n"
+ },
+ {
+  "file": "programs/dsa/d48_delete_from_the_beginning_and_from_the_end_of.py",
+  "label": "DSA 48",
+  "question": "Write a program to Delete from Beginning and from end in DLL",
+  "code": "# DSA Program 48: Delete from the beginning and from the end of a doubly linked list\nclass DNode:\n    def __init__(self, data):\n        self.data = data\n        self.prev = None\n        self.next = None\n\ndef build_dll(values):\n    head = None\n    last = None\n    for v in values:\n        n = DNode(v)\n        if head is None:\n            head = n\n        else:\n            last.next = n\n            n.prev = last\n        last = n\n    return head\n\ndef show_dll(head):\n    temp = head\n    while temp is not None:\n        print(temp.data, end=\" <-> \")\n        temp = temp.next\n    print(\"None\")\n\ndef delete_beginning(head):\n    if head is None:\n        return None\n    head = head.next\n    if head is not None:\n        head.prev = None\n    return head\n\ndef delete_end(head):\n    if head is None or head.next is None:\n        return None\n    temp = head\n    while temp.next is not None:\n        temp = temp.next\n    temp.prev.next = None\n    return head\n\nhead = build_dll([1, 2, 3, 4])\nhead = delete_beginning(head)\nshow_dll(head)          # 2 <-> 3 <-> 4 <-> None\nhead = delete_end(head)\nshow_dll(head)          # 2 <-> 3 <-> None\n"
+ },
+ {
+  "file": "programs/dsa/d49_linear_queue_using_an_array.py",
+  "label": "DSA 49",
+  "question": "Write a Program to Implement Linear Queue using Array.",
+  "code": "# DSA Program 49: Linear queue using an array\nclass LinearQueue:\n    def __init__(self, size):\n        self.data = [None] * size\n        self.size = size\n        self.front = 0\n        self.rear = -1\n\n    def enqueue(self, x):\n        if self.rear == self.size - 1:\n            print(\"Queue is full\")\n            return\n        self.rear = self.rear + 1\n        self.data[self.rear] = x\n\n    def dequeue(self):\n        if self.front > self.rear:\n            print(\"Queue is empty\")\n            return None\n        x = self.data[self.front]\n        self.front = self.front + 1\n        return x\n\nq = LinearQueue(3)\nq.enqueue(5)\nq.enqueue(8)\nq.enqueue(9)\nq.enqueue(11)                  # Queue is full\nprint(\"Removed:\", q.dequeue()) # 5\n"
+ },
+ {
+  "file": "programs/dsa/d50_circular_queue_using_an_array.py",
+  "label": "DSA 50",
+  "question": "Write a Program to Implement Circular Queue",
+  "code": "# DSA Program 50: Circular queue using an array\nclass CircularQueue:\n    def __init__(self, size):\n        self.data = [None] * size\n        self.size = size\n        self.front = 0\n        self.rear = 0\n        self.count = 0\n\n    def enqueue(self, x):\n        if self.count == self.size:\n            print(\"Queue is full\")\n            return\n        self.data[self.rear] = x\n        self.rear = (self.rear + 1) % self.size\n        self.count = self.count + 1\n\n    def dequeue(self):\n        if self.count == 0:\n            print(\"Queue is empty\")\n            return None\n        x = self.data[self.front]\n        self.front = (self.front + 1) % self.size\n        self.count = self.count - 1\n        return x\n\nq = CircularQueue(3)\nq.enqueue(1)\nq.enqueue(2)\nq.enqueue(3)\nq.enqueue(4)                   # Queue is full\nprint(\"Removed:\", q.dequeue()) # 1\nq.enqueue(4)                   # goes to the free spot at the start\n"
+ },
+ {
+  "file": "programs/dsa/d51_stack_using_a_linked_list.py",
+  "label": "DSA 51",
+  "question": "Write a Program to Implement Stack using Linked List",
+  "code": "# DSA Program 51: Stack using a linked list\nclass Node:\n    def __init__(self, data):\n        self.data = data\n        self.next = None\n\nclass Stack:\n    def __init__(self):\n        self.top = None\n\n    def push(self, x):\n        n = Node(x)\n        n.next = self.top\n        self.top = n\n\n    def pop(self):\n        if self.top is None:\n            print(\"Stack is empty\")\n            return None\n        x = self.top.data\n        self.top = self.top.next\n        return x\n\ns = Stack()\ns.push(10)\ns.push(20)\ns.push(30)\nprint(\"Popped:\", s.pop())    # 30\n"
+ },
+ {
+  "file": "programs/dsa/d52_check_balanced_parentheses_using_a_stack.py",
+  "label": "DSA 52",
+  "question": "Write a Program to check for balanced parentheses by using Stacks",
+  "code": "# DSA Program 52: Check balanced parentheses using a stack\ndef is_balanced(expr):\n    stack = []\n    pairs = {\")\": \"(\", \"]\": \"[\", \"}\": \"{\"}\n    for ch in expr:\n        if ch in \"([{\":\n            stack.append(ch)\n        elif ch in \")]}\":\n            if len(stack) == 0 or stack[-1] != pairs[ch]:\n                return False\n            stack.pop()\n    return len(stack) == 0\n\nprint(is_balanced(\"{[()]}\"))    # True\nprint(is_balanced(\"([)]\"))      # False\n"
+ },
+ {
+  "file": "programs/dsa/d53_create_a_bst_and_delete_an_element_root_case.py",
+  "label": "DSA 53",
+  "question": "Write a program to create a binary search tree, and delete an element from binary search tree.",
+  "code": "# DSA Program 53: Create a BST and delete an element (root case)\nclass Node:\n    def __init__(self, value):\n        self.value = value\n        self.left = None\n        self.right = None\n\ndef insert(root, value):\n    if root is None:\n        return Node(value)\n    if value < root.value:\n        root.left = insert(root.left, value)\n    else:\n        root.right = insert(root.right, value)\n    return root\n\ndef find_min(node):\n    while node.left is not None:\n        node = node.left\n    return node\n\ndef delete(root, key):\n    if root is None:\n        return None\n    if key < root.value:\n        root.left = delete(root.left, key)\n    elif key > root.value:\n        root.right = delete(root.right, key)\n    else:\n        if root.left is None:\n            return root.right\n        if root.right is None:\n            return root.left\n        smallest = find_min(root.right)\n        root.value = smallest.value\n        root.right = delete(root.right, smallest.value)\n    return root\n\ndef preorder(root):\n    if root is not None:\n        print(root.value, end=\" \")\n        preorder(root.left)\n        preorder(root.right)\n\nroot = None\nfor v in [50, 30, 70, 20, 40, 60, 80]:\n    root = insert(root, v)\nroot = delete(root, 50)      # delete the ROOT (it has two children)\npreorder(root)\n"
+ },
+ {
+  "file": "programs/dsa/d54_bst_postorder_traversal_left_right_root.py",
+  "label": "DSA 54",
+  "question": "Write a program to implement binary search tree traversal operation- postorder",
+  "code": "# DSA Program 54: BST Postorder traversal (Left, Right, Root)\nclass Node:\n    def __init__(self, value):\n        self.value = value\n        self.left = None\n        self.right = None\n\ndef insert(root, value):\n    if root is None:\n        return Node(value)\n    if value < root.value:\n        root.left = insert(root.left, value)\n    else:\n        root.right = insert(root.right, value)\n    return root\n\ndef postorder(root):\n    if root is not None:\n        postorder(root.left)\n        postorder(root.right)\n        print(root.value, end=\" \")\n\nroot = None\nfor v in [50, 30, 70, 20, 40, 60, 80]:\n    root = insert(root, v)\npostorder(root)     # 20 40 30 60 80 70 50\n"
+ },
+ {
+  "file": "programs/dsa/d55_bst_inorder_preorder_and_postorder_traversals.py",
+  "label": "DSA 55",
+  "question": "Write a program to implement binary search tree traversal operations- In order, Preorder and Post order",
+  "code": "# DSA Program 55: BST Inorder, Preorder and Postorder traversals together\nclass Node:\n    def __init__(self, value):\n        self.value = value\n        self.left = None\n        self.right = None\n\ndef insert(root, value):\n    if root is None:\n        return Node(value)\n    if value < root.value:\n        root.left = insert(root.left, value)\n    else:\n        root.right = insert(root.right, value)\n    return root\n\ndef inorder(root):\n    if root is not None:\n        inorder(root.left)\n        print(root.value, end=\" \")\n        inorder(root.right)\n\ndef preorder(root):\n    if root is not None:\n        print(root.value, end=\" \")\n        preorder(root.left)\n        preorder(root.right)\n\ndef postorder(root):\n    if root is not None:\n        postorder(root.left)\n        postorder(root.right)\n        print(root.value, end=\" \")\n\nroot = None\nfor v in [50, 30, 70, 20, 40, 60, 80]:\n    root = insert(root, v)\nprint(\"Inorder  :\", end=\" \"); inorder(root); print()\nprint(\"Preorder :\", end=\" \"); preorder(root); print()\nprint(\"Postorder:\", end=\" \"); postorder(root); print()\n"
+ },
+ {
+  "file": "programs/dsa/d56_height_depth_of_a_binary_tree.py",
+  "label": "DSA 56",
+  "question": "Write a program to Find the height (or depth) of a binary tree",
+  "code": "# DSA Program 56: Height (depth) of a binary tree\nclass Node:\n    def __init__(self, value):\n        self.value = value\n        self.left = None\n        self.right = None\n\ndef insert(root, value):\n    if root is None:\n        return Node(value)\n    if value < root.value:\n        root.left = insert(root.left, value)\n    else:\n        root.right = insert(root.right, value)\n    return root\n\ndef height(root):\n    if root is None:\n        return 0\n    return 1 + max(height(root.left), height(root.right))\n\nroot = None\nfor v in [50, 30, 70, 20, 40, 60, 80]:\n    root = insert(root, v)\nprint(\"Height =\", height(root))    # 3\n"
+ },
+ {
+  "file": "programs/dsa/d57_dfs_traversal_of_a_graph.py",
+  "label": "DSA 57",
+  "question": "Write a program to perform following graph traversal operations: DFS Traversal",
+  "code": "# DSA Program 57: DFS traversal of a graph\ngraph = {0: [1, 2], 1: [0, 3], 2: [0], 3: [1]}\n\ndef dfs(node, visited):\n    visited.append(node)\n    for nb in graph[node]:\n        if nb not in visited:\n            dfs(nb, visited)\n    return visited\n\nprint(\"DFS order:\", dfs(0, []))     # [0, 1, 3, 2]\n"
+ },
+ {
+  "file": "programs/dsa/d58_graph_using_an_adjacency_matrix.py",
+  "label": "DSA 58",
+  "question": "Write a program to implement Graph using adjacency matrix",
+  "code": "# DSA Program 58: Graph using an adjacency matrix\nn = 4\nmatrix = [[0] * n for _ in range(n)]\nedges = [(0, 1), (0, 2), (1, 2), (2, 3)]\nfor u, v in edges:\n    matrix[u][v] = 1\n    matrix[v][u] = 1\nfor row in matrix:\n    print(row)\n"
+ },
+ {
+  "file": "programs/dsa/d59_binary_search_on_a_sorted_array.py",
+  "label": "DSA 59",
+  "question": "Write a python program to sort an array using Binary Search Algorithm",
+  "code": "# DSA Program 59: Binary Search on a sorted array\narr = [2, 5, 8, 12, 16, 23, 38, 56, 72, 91]\ntarget = int(input(\"Enter number to search: \"))\nlow = 0\nhigh = len(arr) - 1\nfound = -1\nwhile low <= high:\n    mid = (low + high) // 2\n    if arr[mid] == target:\n        found = mid\n        break\n    elif arr[mid] < target:\n        low = mid + 1\n    else:\n        high = mid - 1\nif found == -1:\n    print(\"Not found\")\nelse:\n    print(\"Found at index\", found)\n"
+ },
+ {
+  "file": "programs/dsa/d60_remove_duplicates_from_a_sorted_linked_list.py",
+  "label": "DSA 60",
+  "question": "Write a program to Remove duplicate element from given sorted Linked List:SLL: 3->3 >4->5",
+  "code": "# DSA Program 60: Remove duplicates from a sorted linked list\nclass Node:\n    def __init__(self, data):\n        self.data = data\n        self.next = None\n\ndef build(values):\n    head = None\n    for v in reversed(values):\n        n = Node(v)\n        n.next = head\n        head = n\n    return head\n\ndef show(head):\n    temp = head\n    while temp is not None:\n        print(temp.data, end=\" -> \")\n        temp = temp.next\n    print(\"None\")\n\ndef remove_duplicates(head):\n    temp = head\n    while temp is not None and temp.next is not None:\n        if temp.data == temp.next.data:\n            temp.next = temp.next.next\n        else:\n            temp = temp.next\n    return head\n\nhead = build([3, 3, 4, 5])\nhead = remove_duplicates(head)\nshow(head)          # 3 -> 4 -> 5 -> None\n"
+ },
+ {
+  "file": "programs/python/practical/p01_gcd_of_two_numbers_no_built_in_function.py",
+  "label": "Practical 1",
+  "question": "Write a Python program to compute the Greatest Common Divisor (GCD) of two numbers without using any built-in function.",
+  "code": "# Program 1: GCD of two numbers (no built-in function)\na = int(input(\"Enter first number: \"))\nb = int(input(\"Enter second number: \"))\nx, y = a, b\nwhile y != 0:\n    x, y = y, x % y\nprint(\"GCD is\", x)\n"
+ },
+ {
+  "file": "programs/python/practical/p02_prime_numbers_from_3_to_1000.py",
+  "label": "Practical 2",
+  "question": "Write a Python program to print all prime numbers in the interval from 3 to 1000, including both 3 and 1000.",
+  "code": "# Program 2: Prime numbers from 3 to 1000\nfor n in range(3, 1001):\n    is_prime = True\n    for d in range(2, int(n ** 0.5) + 1):\n        if n % d == 0:\n            is_prime = False\n            break\n    if is_prime:\n        print(n, end=\" \")\n"
+ },
+ {
+  "file": "programs/python/practical/p03_factorial_of_a_number.py",
+  "label": "Practical 3",
+  "question": "Write a Python program to find the factorial of a given number.",
+  "code": "# Program 3: Factorial of a number\nn = int(input(\"Enter a number: \"))\nfact = 1\nfor i in range(1, n + 1):\n    fact = fact * i\nprint(\"Factorial of\", n, \"is\", fact)\n"
+ },
+ {
+  "file": "programs/python/practical/p04_pattern_a_a_b_a_b_c_a_b_c_d_a_b_c_d_e.py",
+  "label": "Practical 4",
+  "question": "Write a Python program to print the following pattern: A A B A B C A B C D A B C D E",
+  "code": "# Program 4: Pattern: A / A B / A B C / A B C D / A B C D E\nletters = \"ABCDE\"\nfor i in range(5):\n    print(\" \".join(letters[:i + 1]))\n"
+ },
+ {
+  "file": "programs/python/practical/p05_numbers_2000_to_3200_divisible_by_7_but_not_b.py",
+  "label": "Practical 5",
+  "question": "Write a Python program to find and display all numbers between 2000 and 3200 (both inclusive) that are divisible by 7 but are not multiples of 5.",
+  "code": "# Program 5: Numbers 2000 to 3200 divisible by 7 but not by 5\nfor n in range(2000, 3201):\n    if n % 7 == 0 and n % 5 != 0:\n        print(n, end=\" \")\n"
+ },
+ {
+  "file": "programs/python/practical/p06_string_of_10_characters_5_same_letters_in_a_r.py",
+  "label": "Practical 6",
+  "question": "Write a Python program to accept a string of exactly 10 characters from the user and print True if any character occurs consecutively five times in the string; otherwise, print False.",
+  "code": "# Program 6: String of 10 characters: 5 same letters in a row?\ns = input(\"Enter exactly 10 characters: \")\nif len(s) != 10:\n    print(\"Please enter exactly 10 characters\")\nelse:\n    found = False\n    for i in range(len(s) - 4):\n        if s[i] == s[i+1] == s[i+2] == s[i+3] == s[i+4]:\n            found = True\n            break\n    print(found)\n"
+ },
+ {
+  "file": "programs/python/practical/p07_five_commonly_used_string_methods.py",
+  "label": "Practical 7",
+  "question": "Write a Python program to demonstrate any five commonly used string methods with suitable examples.",
+  "code": "# Program 7: Five commonly used string methods\ntext = \"  Python is fun  \"\nprint(text.strip())            # removes spaces at both ends\nprint(text.upper())            # makes all letters CAPITAL\nprint(text.lower())            # makes all letters small\nprint(text.replace(\"fun\", \"cool\"))   # changes one word\nprint(text.split())            # breaks sentence into a list of words\n"
+ },
+ {
+  "file": "programs/python/practical/p08_five_commonly_used_list_methods.py",
+  "label": "Practical 8",
+  "question": "Write a Python program to demonstrate any five commonly used list methods with suitable examples.",
+  "code": "# Program 8: Five commonly used list methods\nnums = [5, 2, 9]\nnums.append(7)        # add at the END\nnums.insert(1, 4)     # add at position 1\nnums.remove(9)        # remove the value 9\nlast = nums.pop()     # remove the LAST item and keep it\nnums.sort()           # arrange small to big\nprint(nums, last)\n"
+ },
+ {
+  "file": "programs/python/practical/p09_five_commonly_used_tuple_operations.py",
+  "label": "Practical 9",
+  "question": "Write a Python program to demonstrate any five commonly used tuple operations or built-in functions with suitable examples.",
+  "code": "# Program 9: Five commonly used tuple operations\nt = (10, 20, 30, 20, 40)\nprint(t[0])            # first item (index 0)\nprint(len(t))          # how many items\nprint(t.count(20))     # how many times 20 appears\nprint(t.index(30))     # position of 30\nprint(max(t), min(t), sum(t))\nprint(20 in t)         # is 20 inside the tuple?\n"
+ },
+ {
+  "file": "programs/python/practical/p10_five_commonly_used_dictionary_methods.py",
+  "label": "Practical 10",
+  "question": "Write a Python program to demonstrate any five commonly used dictionary methods with suitable examples.",
+  "code": "# Program 10: Five commonly used dictionary methods\nstudent = {\"name\": \"Asha\", \"age\": 19}\nprint(student.keys())          # all the labels\nprint(student.values())        # all the values\nprint(student.items())         # label and value pairs\nprint(student.get(\"age\"))      # get the value for a label\nstudent.update({\"marks\": 88})  # add a new label and value\nprint(student)\n"
+ },
+ {
+  "file": "programs/python/practical/p11_sum_and_product_of_all_elements_in_a_list.py",
+  "label": "Practical 11",
+  "question": "Write a Python program to find the sum and product of all elements in a given list.",
+  "code": "# Program 11: Sum and product of all elements in a list\nnums = [2, 3, 4, 5]\ntotal = 0\nproduct = 1\nfor n in nums:\n    total = total + n\n    product = product * n\nprint(\"Sum =\", total)\nprint(\"Product =\", product)\n"
+ },
+ {
+  "file": "programs/python/practical/p12_common_elements_in_two_lists.py",
+  "label": "Practical 12",
+  "question": "Write a Python program to find and display the common elements present in two given lists.",
+  "code": "# Program 12: Common elements in two lists\na = [1, 2, 3, 4, 5]\nb = [4, 5, 6, 7, 1]\ncommon = []\nfor x in a:\n    if x in b and x not in common:\n        common.append(x)\nprint(\"Common elements:\", common)\n"
+ },
+ {
+  "file": "programs/python/practical/p13_union_intersection_difference_symmetric_diffe.py",
+  "label": "Practical 13",
+  "question": "Write a Python program to create two sets and find their union, intersection, difference, and symmetric difference using both set methods and set operators.",
+  "code": "# Program 13: Union, intersection, difference, symmetric difference of sets\na = {1, 2, 3, 4}\nb = {3, 4, 5, 6}\nprint(\"Union (method):\", a.union(b))\nprint(\"Union (operator):\", a | b)\nprint(\"Intersection (method):\", a.intersection(b))\nprint(\"Intersection (operator):\", a & b)\nprint(\"Difference (method):\", a.difference(b))\nprint(\"Difference (operator):\", a - b)\nprint(\"Sym difference (method):\", a.symmetric_difference(b))\nprint(\"Sym difference (operator):\", a ^ b)\n"
+ },
+ {
+  "file": "programs/python/practical/p14_sort_a_dictionary_by_keys_and_by_values.py",
+  "label": "Practical 14",
+  "question": "Write a Python program to sort a dictionary by its keys and by its values in ascending order.",
+  "code": "# Program 14: Sort a dictionary by keys and by values\nd = {\"banana\": 3, \"apple\": 5, \"cherry\": 1}\nby_key = dict(sorted(d.items()))\nby_value = dict(sorted(d.items(), key=lambda item: item[1]))\nprint(\"Sorted by keys:\", by_key)\nprint(\"Sorted by values:\", by_value)\n"
+ },
+ {
+  "file": "programs/python/practical/p15_count_each_character_in_a_string_using_a_dict.py",
+  "label": "Practical 15",
+  "question": "Write a Python program to count the frequency of each character in a given string and store the results in a dictionary.",
+  "code": "# Program 15: Count each character in a string using a dictionary\ntext = input(\"Enter a string: \")\nfreq = {}\nfor ch in text:\n    freq[ch] = freq.get(ch, 0) + 1\nprint(freq)\n"
+ },
+ {
+  "file": "programs/python/practical/p16_change_the_last_character_of_each_word_to_upp.py",
+  "label": "Practical 16",
+  "question": "Write a Python program to convert the last character of each word in a given string to uppercase. Input:python is programming language Output: pythoN iS programminG languagE",
+  "code": "# Program 16: Change the last character of each word to uppercase\ntext = input(\"Enter a sentence: \")\nwords = text.split()\nnew_words = []\nfor word in words:\n    new_word = word[:-1] + word[-1].upper()\n    new_words.append(new_word)\nprint(\" \".join(new_words))\n"
+ },
+ {
+  "file": "programs/python/practical/p17_keep_only_the_all_digit_items_and_convert_to.py",
+  "label": "Practical 17",
+  "question": "Write a Python program using list comprehension to create a separate list containing only those elements from the given list that consist entirely of digits. Convert the selected elements into integers. Input: input_list = ['hello', 'm', '44', 'welcome99', '360'] Output: [44, 360]",
+  "code": "# Program 17: Keep only the all-digit items and convert to integers\ninput_list = ['hello', 'm', '44', 'welcome99', '360']\nresult = [int(item) for item in input_list if item.isdigit()]\nprint(result)\n"
+ },
+ {
+  "file": "programs/python/practical/p18_dictionary_of_numbers_1_to_10_and_their_cubes.py",
+  "label": "Practical 18",
+  "question": "Using dictionary comprehension, create a dictionary containing the numbers from 1 to 10 as keys and their cubes as values. Expected Output:{1: 1, 2: 8, 3: 27, ..., 10: 1000}",
+  "code": "# Program 18: Dictionary of numbers 1 to 10 and their cubes\ncubes = {n: n ** 3 for n in range(1, 11)}\nprint(cubes)\n"
+ },
+ {
+  "file": "programs/python/practical/p19_list_of_1_to_20_and_only_the_even_numbers.py",
+  "label": "Practical 19",
+  "question": "Write a Python program to create a list of numbers from 1 to 20 and create a new list containing only the even numbers using list comprehension.",
+  "code": "# Program 19: List of 1 to 20 and only the even numbers\nnumbers = [n for n in range(1, 21)]\nevens = [n for n in numbers if n % 2 == 0]\nprint(\"All:\", numbers)\nprint(\"Even:\", evens)\n"
+ },
+ {
+  "file": "programs/python/practical/p20_sort_tuples_name_age_height_by_name_then_age.py",
+  "label": "Practical 20",
+  "question": "Write a Python program to sort a list of tuples containing (name, age, height) in ascending order. The tuples should be sorted using the following priority: 1. Sort by name. 2. If the names are the same, sort by age. 3. If both name and age are the same, sort by height. Accept the tuples from the user.",
+  "code": "# Program 20: Sort tuples (name, age, height) by name, then age, then height\nn = int(input(\"How many people? \"))\npeople = []\nfor i in range(n):\n    name = input(\"Name: \")\n    age = int(input(\"Age: \"))\n    height = float(input(\"Height (in cm): \"))\n    people.append((name, age, height))\npeople.sort()\nprint(\"Sorted list:\", people)\n"
+ },
+ {
+  "file": "programs/python/practical/p21_word_frequency_keys_sorted_alphabetically.py",
+  "label": "Practical 21",
+  "question": "Write a Python program to compute the frequency of each word in a given input text. Store the word frequencies in a dictionary and display the dictionary after sorting the keys in alphanumeric order.",
+  "code": "# Program 21: Word frequency, keys sorted alphabetically\ntext = input(\"Enter a text: \")\nwords = text.lower().split()\nfreq = {}\nfor w in words:\n    freq[w] = freq.get(w, 0) + 1\nsorted_freq = dict(sorted(freq.items()))\nprint(sorted_freq)\n"
+ },
+ {
+  "file": "programs/python/practical/p22_pairs_of_indices_whose_values_add_up_to_targe.py",
+  "label": "Practical 22",
+  "question": "Write a Python program to find all pairs of indices of elements in a given list whose values add up to a specified target value. Input: numbers = [10, 20, 10, 40, 50, 60, 70] target = 50 Expected Output: (0, 3) (2, 3)",
+  "code": "# Program 22: Pairs of indices whose values add up to target\nnumbers = [10, 20, 10, 40, 50, 60, 70]\ntarget = 50\nfor i in range(len(numbers)):\n    for j in range(i + 1, len(numbers)):\n        if numbers[i] + numbers[j] == target:\n            print((i, j), end=\" \")\nprint()\n"
+ },
+ {
+  "file": "programs/python/practical/p23_student_loan_eligibility_question_statement_o.py",
+  "label": "Practical 23",
+  "question": "A government wants to provide student loans to eligible students. A student is eligible if their age is between 17 and 21 years (inclusive) and their academic score is at least 80%.",
+  "code": "# Program 23: Student loan eligibility (question statement only)\n# Rule: age must be 17 to 21 (both included) AND marks must be 80% or more.\n# This is the rule that Program 24 uses.\n"
+ },
+ {
+  "file": "programs/python/practical/p24_accept_name_age_marks_and_check_loan_eligibil.py",
+  "label": "Practical 24",
+  "question": "Write a Python program to accept the student's name, age, and academic marks and display whether the student is eligible for the loan.",
+  "code": "# Program 24: Accept name, age, marks and check loan eligibility\nname = input(\"Name: \")\nage = int(input(\"Age: \"))\nmarks = float(input(\"Academic marks (%): \"))\nif 17 <= age <= 21 and marks >= 80:\n    print(name, \"is ELIGIBLE for the loan\")\nelse:\n    print(name, \"is NOT eligible for the loan\")\n"
+ },
+ {
+  "file": "programs/python/practical/p25_reverse_each_word_keep_the_word_order.py",
+  "label": "Practical 25",
+  "question": "Write a Python function that accepts a string from the user and reverses each word of the string without changing the order of the words. Input: Python is easy Output: nohtyP si ysae",
+  "code": "# Program 25: Reverse each word, keep the word order\ndef reverse_each_word(sentence):\n    words = sentence.split()\n    new_words = [w[::-1] for w in words]\n    return \" \".join(new_words)\n\ntext = input(\"Enter a sentence: \")\nprint(reverse_each_word(text))\n"
+ },
+ {
+  "file": "programs/python/practical/p26_add_two_matrices_using_lists.py",
+  "label": "Practical 26",
+  "question": "Write a Python program to add two matrices using lists. Accept the elements of both matrices from the user and display the resulting matrix.",
+  "code": "# Program 26: Add two matrices using lists\ndef read_matrix(name, rows, cols):\n    m = []\n    for i in range(rows):\n        row = []\n        for j in range(cols):\n            row.append(int(input(name + \"[\" + str(i) + \"][\" + str(j) + \"]: \")))\n        m.append(row)\n    return m\n\nrows = int(input(\"Rows: \"))\ncols = int(input(\"Columns: \"))\nA = read_matrix(\"A\", rows, cols)\nB = read_matrix(\"B\", rows, cols)\nC = [[A[i][j] + B[i][j] for j in range(cols)] for i in range(rows)]\nprint(\"Result:\")\nfor row in C:\n    print(row)\n"
+ },
+ {
+  "file": "programs/python/practical/p27_generator_function_my_range_start_stop_step.py",
+  "label": "Practical 27",
+  "question": "Write a generator function my_range(start, stop, step) that accepts three arguments and generates numbers in the same manner as the built-in range() function.",
+  "code": "# Program 27: Generator function my_range(start, stop, step)\ndef my_range(start, stop, step):\n    if step == 0:\n        raise ValueError(\"step cannot be 0\")\n    current = start\n    while (step > 0 and current < stop) or (step < 0 and current > stop):\n        yield current\n        current = current + step\n\nfor x in my_range(0, 10, 2):\n    print(x, end=\" \")\n"
+ },
+ {
+  "file": "programs/python/practical/p28_unique_keep_only_unique_items_in_original_ord.py",
+  "label": "Practical 28",
+  "question": "Write a Python function unique() that accepts a list and returns a new list containing only the unique elements, preserving their original order.",
+  "code": "# Program 28: unique() - keep only unique items, in original order\ndef unique(items):\n    result = []\n    for item in items:\n        if item not in result:\n            result.append(item)\n    return result\n\nprint(unique([3, 1, 3, 2, 1, 5]))\n"
+ },
+ {
+  "file": "programs/python/practical/p29_reverse_reverse_a_list_without_reverse_or_sli.py",
+  "label": "Practical 29",
+  "question": "Write a Python function reverse() to reverse a list without using the built-in reverse() method or slicing.",
+  "code": "# Program 29: reverse() - reverse a list without reverse() or slicing\ndef reverse(items):\n    left = 0\n    right = len(items) - 1\n    while left < right:\n        items[left], items[right] = items[right], items[left]\n        left = left + 1\n        right = right - 1\n    return items\n\nprint(reverse([1, 2, 3, 4, 5]))\n"
+ },
+ {
+  "file": "programs/python/practical/p30_print_the_longer_of_two_strings.py",
+  "label": "Practical 30",
+  "question": "Define a Python function that accepts two strings as input and prints the string with the greater length. If both strings have the same length, print both strings on separate lines.",
+  "code": "# Program 30: Print the longer of two strings\ndef longer_string(s1, s2):\n    if len(s1) > len(s2):\n        print(s1)\n    elif len(s2) > len(s1):\n        print(s2)\n    else:\n        print(s1)\n        print(s2)\n\na = input(\"First string: \")\nb = input(\"Second string: \")\nlonger_string(a, b)\n"
+ },
+ {
+  "file": "programs/python/practical/p31_recursive_fibonacci_first_n_terms.py",
+  "label": "Practical 31",
+  "question": "Write a recursive Python function to generate and display the first n terms of the Fibonacci sequence. Input: 7 Output: 0 1 1 2 3 5 8",
+  "code": "# Program 31: Recursive Fibonacci: first n terms\ndef fib(k):\n    if k == 0:\n        return 0\n    if k == 1:\n        return 1\n    return fib(k - 1) + fib(k - 2)\n\nn = int(input(\"How many terms? \"))\nfor i in range(n):\n    print(fib(i), end=\" \")\n"
+ },
+ {
+  "file": "programs/python/practical/p32_function_is_prime_n_returns_true_or_false.py",
+  "label": "Practical 32",
+  "question": "Write a Python function that accepts an integer as an argument and returns True if the number is prime; otherwise, it returns False.",
+  "code": "# Program 32: Function is_prime(n) returns True or False\ndef is_prime(n):\n    if n < 2:\n        return False\n    for d in range(2, int(n ** 0.5) + 1):\n        if n % d == 0:\n            return False\n    return True\n\nnum = int(input(\"Enter a number: \"))\nprint(is_prime(num))\n"
+ },
+ {
+  "file": "programs/python/practical/p33_library_class_read_compute_fine_display.py",
+  "label": "Practical 33",
+  "question": "Create a Python class named Library with the following data attributes: Accession Number Title Author Publisher The class should contain the following methods: read() – to accept the accession number, title, author, and publisher compute() – to accept the number of days the book is overdue and calculate the fine at the rate of ₹5 per day display() – to display the book details and the calculated fine",
+  "code": "# Program 33: Library class: read, compute fine, display\nclass Library:\n    def read(self):\n        self.accession = input(\"Accession number: \")\n        self.title = input(\"Title: \")\n        self.author = input(\"Author: \")\n        self.publisher = input(\"Publisher: \")\n\n    def compute(self):\n        days = int(input(\"Days overdue: \"))\n        self.fine = days * 5\n\n    def display(self):\n        print(\"Accession:\", self.accession)\n        print(\"Title:\", self.title)\n        print(\"Author:\", self.author)\n        print(\"Publisher:\", self.publisher)\n        print(\"Fine: Rs.\", self.fine)\n\nbook = Library()\nbook.read()\nbook.compute()\nbook.display()\n"
+ },
+ {
+  "file": "programs/python/practical/p34_investment_class_value_after_n_years.py",
+  "label": "Practical 34",
+  "question": "Write a Python class named Investment with attributes principal and interest. The constructor should initialize these attributes. Define a method value_after(n) that returns the value of the investment after n years using the formula: Value = P × (1 + i)^n where P is the principal amount and i is the interest rate",
+  "code": "# Program 34: Investment class: value after n years\nclass Investment:\n    def __init__(self, principal, interest):\n        self.principal = principal\n        self.interest = interest\n\n    def value_after(self, n):\n        return self.principal * (1 + self.interest) ** n\n\ninv = Investment(1000, 0.08)\nprint(\"Value after 2 years:\", inv.value_after(2))\n"
+ },
+ {
+  "file": "programs/python/practical/p35_product_class_with_discount_and_stock_update.py",
+  "label": "Practical 35",
+  "question": "Write a Python class named Product with the following attributes: name – name of the product amount – number of items available in stock price – regular price of one item Define the following methods: i) get_price(quantity) – returns the total cost of purchasing the specified quantity using these discount rules: a) Less than 10 items: No discount b) 10 to 99 items: 10% discount c) 100 or more items: 20% discount ii) make_purchase(quantity) – decreases the stock quantity by the purchased quantity.",
+  "code": "# Program 35: Product class with discount and stock update\nclass Product:\n    def __init__(self, name, amount, price):\n        self.name = name\n        self.amount = amount\n        self.price = price\n\n    def get_price(self, quantity):\n        total = quantity * self.price\n        if quantity >= 100:\n            total = total * 0.80\n        elif quantity >= 10:\n            total = total * 0.90\n        return total\n\n    def make_purchase(self, quantity):\n        if quantity <= self.amount:\n            self.amount = self.amount - quantity\n        else:\n            print(\"Not enough stock\")\n\np = Product(\"Pen\", 500, 10)\nprint(\"Cost of 12 pens:\", p.get_price(12))\np.make_purchase(12)\nprint(\"Stock left:\", p.amount)\n"
+ },
+ {
+  "file": "programs/python/practical/p36_class_with_getstring_and_printstring_in_upper.py",
+  "label": "Practical 36",
+  "question": "Define a Python class with the following two methods: a. getString() – to accept a string from the user. b. printString() – to display the string in uppercase",
+  "code": "# Program 36: Class with getString() and printString() in uppercase\nclass StringHolder:\n    def getString(self):\n        self.text = input(\"Enter a string: \")\n\n    def printString(self):\n        print(self.text.upper())\n\ns = StringHolder()\ns.getString()\ns.printString()\n"
+ },
+ {
+  "file": "programs/python/practical/p37_circle_class_area_and_perimeter.py",
+  "label": "Practical 37",
+  "question": "Write a Python class named Circle that is initialized with a radius and contains two methods to calculate and display the area and perimeter of the circle.",
+  "code": "# Program 37: Circle class: area and perimeter\nimport math\n\nclass Circle:\n    def __init__(self, radius):\n        self.radius = radius\n\n    def calculate_area(self):\n        area = math.pi * self.radius ** 2\n        print(\"Area:\", round(area, 2))\n\n    def calculate_perimeter(self):\n        perimeter = 2 * math.pi * self.radius\n        print(\"Perimeter:\", round(perimeter, 2))\n\nc = Circle(5)\nc.calculate_area()\nc.calculate_perimeter()\n"
+ },
+ {
+  "file": "programs/python/practical/p38_shape_and_square_inheritance.py",
+  "label": "Practical 38",
+  "question": "Define a Python class named Shape and a subclass named Square. The Square class should have an __init__() method that accepts the side length. Both classes should have an area() method. The area() method of Shape should return 0 by default, while the area() method of Square should return the area of the square.",
+  "code": "# Program 38: Shape and Square (inheritance)\nclass Shape:\n    def area(self):\n        return 0\n\nclass Square(Shape):\n    def __init__(self, side):\n        self.side = side\n\n    def area(self):\n        return self.side * self.side\n\ns = Shape()\nq = Square(4)\nprint(\"Shape area:\", s.area())\nprint(\"Square area:\", q.area())\n"
+ },
+ {
+  "file": "programs/python/practical/p39_password_validation_with_rules.py",
+  "label": "Practical 39",
+  "question": "Write a Python program to validate a password entered by the user using the following rules: • It must contain at least one lowercase letter [a-z]. • It must contain at least one uppercase letter [A-Z]. • It must contain at least one digit [0-9]. • It must contain at least one special character from [$#@]. • Minimum length: 6 characters • Maximum length: 16 characters. Display whether the password is valid or invalid.",
+  "code": "# Program 39: Password validation with rules\npassword = input(\"Enter password: \")\n\nhas_lower = any(c.islower() for c in password)\nhas_upper = any(c.isupper() for c in password)\nhas_digit = any(c.isdigit() for c in password)\nhas_special = any(c in \"$#@\" for c in password)\ngood_length = 6 <= len(password) <= 16\n\nif has_lower and has_upper and has_digit and has_special and good_length:\n    print(\"Password is VALID\")\nelse:\n    print(\"Password is INVALID\")\n"
+ },
+ {
+  "file": "programs/python/practical/p40_email_validation_using_regular_expressions.py",
+  "label": "Practical 40",
+  "question": "Write a Python program using Regular Expressions to validate an email address. The program should accept an email address from the user and display whether it is valid or invalid.",
+  "code": "# Program 40: Email validation using Regular Expressions\nimport re\n\npattern = r\"^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}$\"\nemail = input(\"Enter email: \")\n\nif re.fullmatch(pattern, email):\n    print(\"Valid email\")\nelse:\n    print(\"Invalid email\")\n"
+ },
+ {
+  "file": "programs/python/practical/p41_10_digit_mobile_number_starts_with_7_8_or_9.py",
+  "label": "Practical 41",
+  "question": "Write a Python program using Regular Expressions to validate a 10-digit mobile number. Rules: 1. The number must contain exactly 10 digits. 2. The first digit must be 7, 8, or 9. Display whether the entered mobile number is valid or invalid.",
+  "code": "# Program 41: 10-digit mobile number (starts with 7, 8 or 9)\nimport re\n\nnumber = input(\"Enter mobile number: \")\n\nif re.fullmatch(r\"[789][0-9]{9}\", number):\n    print(\"Valid mobile number\")\nelse:\n    print(\"Invalid mobile number\")\n"
+ },
+ {
+  "file": "programs/python/practical/p42_identifier_validation_using_regular_expressio.py",
+  "label": "Practical 42",
+  "question": "Write a Python program using Regular Expressions to validate an identifier according to the following rules: 1. Allowed characters are a-z, A-Z, 0-9, and #. 2. The first character must be a lowercase alphabet from a to k. 3. The second character must be a digit divisible by 3. 4. The identifier must contain at least 2 characters. Display whether the entered string is a valid identifier or not.",
+  "code": "# Program 42: Identifier validation using Regular Expressions\nimport re\n\npattern = r\"[a-k][0369][A-Za-z0-9#]*\"\ntext = input(\"Enter identifier: \")\n\nif re.fullmatch(pattern, text):\n    print(\"Valid identifier\")\nelse:\n    print(\"Invalid identifier\")\n"
+ },
+ {
+  "file": "programs/python/practical/p43_exception_when_employee_name_is_not_in_the_li.py",
+  "label": "Practical 43",
+  "question": "Write a Python program to raise and handle an exception if the user enters an employee name that is not present in a predefined list of employees.",
+  "code": "# Program 43: Exception when employee name is not in the list\nemployees = [\"Ravi\", \"Priya\", \"Amit\"]\n\nname = input(\"Enter employee name: \")\ntry:\n    if name not in employees:\n        raise ValueError(name + \" is not in the employee list\")\n    print(\"Employee found:\", name)\nexcept ValueError as e:\n    print(\"Error:\", e)\n"
+ },
+ {
+  "file": "programs/python/practical/p44_voting_eligibility_with_exception_handling.py",
+  "label": "Practical 44",
+  "question": "Write a Python program to accept the age of a person and check whether the person is eligible to vote. Raise and handle an exception if the age is negative or the person is not eligible to vote.",
+  "code": "# Program 44: Voting eligibility with exception handling\ntry:\n    age = int(input(\"Enter age: \"))\n    if age < 0:\n        raise ValueError(\"Age cannot be negative\")\n    if age < 18:\n        raise ValueError(\"Not eligible to vote (must be 18 or more)\")\n    print(\"Eligible to vote\")\nexcept ValueError as e:\n    print(\"Error:\", e)\n"
+ },
+ {
+  "file": "programs/python/practical/p45_password_length_exception.py",
+  "label": "Practical 45",
+  "question": "Write a Python program to accept a password from the user and raise and handle an exception if the password length is not within the specified valid range.",
+  "code": "# Program 45: Password length exception\ntry:\n    pwd = input(\"Enter password: \")\n    if not (6 <= len(pwd) <= 16):\n        raise ValueError(\"Password length must be 6 to 16 characters\")\n    print(\"Password accepted\")\nexcept ValueError as e:\n    print(\"Error:\", e)\n"
+ },
+ {
+  "file": "programs/python/practical/p46_thread_synchronization_using_rlock_factorials.py",
+  "label": "Practical 46",
+  "question": "Write a Python program to demonstrate thread synchronization using RLock. Accept two numbers from the user and calculate their factorials using two threads while ensuring proper synchronization.",
+  "code": "# Program 46: Thread synchronization using RLock (factorials)\nimport threading\n\nlock = threading.RLock()\n\ndef factorial(n, label):\n    with lock:\n        result = 1\n        for i in range(1, n + 1):\n            result = result * i\n        print(label, \": factorial of\", n, \"is\", result)\n\nn1 = int(input(\"First number: \"))\nn2 = int(input(\"Second number: \"))\nt1 = threading.Thread(target=factorial, args=(n1, \"Thread 1\"))\nt2 = threading.Thread(target=factorial, args=(n2, \"Thread 2\"))\nt1.start()\nt2.start()\nt1.join()\nt2.join()\n"
+ },
+ {
+  "file": "programs/python/practical/p47_one_thread_for_square_one_thread_for_factoria.py",
+  "label": "Practical 47",
+  "question": "Write a Python multithreading program in which one thread calculates the square of a number and another thread calculates the factorial of a number. Display the results and the total execution time.",
+  "code": "# Program 47: One thread for square, one thread for factorial, with total time\nimport threading\nimport time\n\ndef square(n, results):\n    results[\"square\"] = n * n\n\ndef factorial(n, results):\n    f = 1\n    for i in range(1, n + 1):\n        f = f * i\n    results[\"factorial\"] = f\n\nn = int(input(\"Enter a number: \"))\nresults = {}\nstart = time.time()\n\nt1 = threading.Thread(target=square, args=(n, results))\nt2 = threading.Thread(target=factorial, args=(n, results))\nt1.start()\nt2.start()\nt1.join()\nt2.join()\n\nend = time.time()\nprint(\"Square:\", results[\"square\"])\nprint(\"Factorial:\", results[\"factorial\"])\nprint(\"Total time:\", round(end - start, 6), \"seconds\")\n"
+ },
+ {
+  "file": "programs/python/practical/p48_user_defined_exception_noteligiblefordrivingl.py",
+  "label": "Practical 48",
+  "question": "Write a Python program to create and use a user-defined exception named NotEligibleForDrivingLicense. Accept the user's age and raise this exception if the age is less than 18.",
+  "code": "# Program 48: User-defined exception NotEligibleForDrivingLicense\nclass NotEligibleForDrivingLicense(Exception):\n    pass\n\ntry:\n    age = int(input(\"Enter age: \"))\n    if age < 18:\n        raise NotEligibleForDrivingLicense(\"Age must be 18 or more\")\n    print(\"Eligible for driving license\")\nexcept NotEligibleForDrivingLicense as e:\n    print(\"Error:\", e)\n"
+ },
+ {
+  "file": "programs/python/practical/p49_check_prime_with_invalid_input_handling.py",
+  "label": "Practical 49",
+  "question": "Write a Python program to check whether a given number is prime or not. Handle invalid input using an appropriate exception.",
+  "code": "# Program 49: Check prime with invalid input handling\ntry:\n    n = int(input(\"Enter a number: \"))\n    if n < 2:\n        print(n, \"is not prime\")\n    else:\n        prime = True\n        for d in range(2, int(n ** 0.5) + 1):\n            if n % d == 0:\n                prime = False\n                break\n        if prime:\n            print(n, \"is prime\")\n        else:\n            print(n, \"is not prime\")\nexcept ValueError:\n    print(\"Invalid input! Please type a whole number.\")\n"
+ },
+ {
+  "file": "programs/python/practical/p50_division_with_valueerror_and_zerodivisionerro.py",
+  "label": "Practical 50",
+  "question": "Write a Python program to accept two numbers from the user and perform division. Handle ValueError if the user enters nonnumeric input and ZeroDivisionError if the second number is zero.",
+  "code": "# Program 50: Division with ValueError and ZeroDivisionError handling\ntry:\n    a = int(input(\"First number: \"))\n    b = int(input(\"Second number: \"))\n    print(\"Result:\", a / b)\nexcept ValueError:\n    print(\"Please enter numbers only\")\nexcept ZeroDivisionError:\n    print(\"You cannot divide by zero\")\n"
+ },
+ {
+  "file": "programs/python/practical/p51_mongodb_book_collection_create_insert_find_up.py",
+  "label": "Practical 51",
+  "question": "Write a Python program to connect to a MongoDB database and perform the following operations on a Book collection. The collection should contain the following fields: • Book_name • Book_code • Book_author • Book_price • Book_publication_year Perform the following operations: i) Create the Book collection. ii) Insert five documents. iii) Find and display books whose price is between ₹500 and ₹800. iv) Update the price of the book \"Python Programming\" to ₹1000. v) Display all books sorted by publication year.",
+  "code": "# Program 51: MongoDB: Book collection (create, insert, find, update, sort)\nfrom pymongo import MongoClient\n\nclient = MongoClient(\"mongodb://localhost:27017/\")\ndb = client[\"practicaldb\"]\nif \"Book\" not in db.list_collection_names():\n    db.create_collection(\"Book\")\nbooks = db[\"Book\"]\nbooks.delete_many({})\n\nbooks.insert_many([\n    {\"Book_name\": \"Python Programming\", \"Book_code\": \"B101\", \"Book_author\": \"Ravi\", \"Book_price\": 750, \"Book_publication_year\": 2020},\n    {\"Book_name\": \"Data Structures\", \"Book_code\": \"B102\", \"Book_author\": \"Asha\", \"Book_price\": 600, \"Book_publication_year\": 2018},\n    {\"Book_name\": \"Database Systems\", \"Book_code\": \"B103\", \"Book_author\": \"Mehta\", \"Book_price\": 900, \"Book_publication_year\": 2022},\n    {\"Book_name\": \"Operating Systems\", \"Book_code\": \"B104\", \"Book_author\": \"Iyer\", \"Book_price\": 450, \"Book_publication_year\": 2016},\n    {\"Book_name\": \"Computer Networks\", \"Book_code\": \"B105\", \"Book_author\": \"Singh\", \"Book_price\": 550, \"Book_publication_year\": 2021},\n])\n\nprint(\"Price 500 to 800:\")\nfor b in books.find({\"Book_price\": {\"$gte\": 500, \"$lte\": 800}}, {\"_id\": 0}):\n    print(b)\n\nbooks.update_one({\"Book_name\": \"Python Programming\"}, {\"$set\": {\"Book_price\": 1000}})\n\nprint(\"Sorted by year:\")\nfor b in books.find({}, {\"_id\": 0}).sort(\"Book_publication_year\", 1):\n    print(b)\n"
+ },
+ {
+  "file": "programs/python/practical/p52_mongodb_students_collection.py",
+  "label": "Practical 52",
+  "question": "Write a Python program to connect to MongoDB and perform the following operations on a students collection: i) Insert at least five student documents containing roll_no, name, course, and marks. ii) Display students whose marks are greater than 75. iii) Display only the name and marks fields. iv) Sort students by marks in descending order. v) Count the total number of students.",
+  "code": "# Program 52: MongoDB: students collection\nfrom pymongo import MongoClient, DESCENDING\n\nclient = MongoClient(\"mongodb://localhost:27017/\")\ndb = client[\"practicaldb\"]\nstudents = db[\"students\"]\nstudents.delete_many({})\n\nstudents.insert_many([\n    {\"roll_no\": 1, \"name\": \"Anita\", \"course\": \"MCA\", \"marks\": 82},\n    {\"roll_no\": 2, \"name\": \"Bharat\", \"course\": \"MCA\", \"marks\": 68},\n    {\"roll_no\": 3, \"name\": \"Chitra\", \"course\": \"MCA\", \"marks\": 91},\n    {\"roll_no\": 4, \"name\": \"Dev\", \"course\": \"MCA\", \"marks\": 75},\n    {\"roll_no\": 5, \"name\": \"Esha\", \"course\": \"MCA\", \"marks\": 79},\n])\n\nprint(\"Marks greater than 75:\")\nfor s in students.find({\"marks\": {\"$gt\": 75}}, {\"_id\": 0}):\n    print(s)\n\nprint(\"Only name and marks:\")\nfor s in students.find({}, {\"_id\": 0, \"name\": 1, \"marks\": 1}):\n    print(s)\n\nprint(\"Sorted by marks (high to low):\")\nfor s in students.find({}, {\"_id\": 0}).sort(\"marks\", DESCENDING):\n    print(s)\n\nprint(\"Total students:\", students.count_documents({}))\n"
+ },
+ {
+  "file": "programs/python/practical/p53_mongodb_restaurants_collection.py",
+  "label": "Practical 53",
+  "question": "Write a Python program to connect to a MongoDB database and perform the following operations on a restaurants collection. Assume a suitable document structure containing fields such as restaurant_id, name, establishment_year, cuisine, and score. Perform the following operations: i) Display all documents in the restaurants collection. ii) Display only the fields restaurant_id, name, establishment_year, and cuisine. iii) Find and display restaurants that have a score greater than 90. iv) Display restaurant names in ascending order. v) Update the score of restaurants having an establishment year of 2019.",
+  "code": "# Program 53: MongoDB: restaurants collection\nfrom pymongo import MongoClient, ASCENDING\n\nclient = MongoClient(\"mongodb://localhost:27017/\")\ndb = client[\"practicaldb\"]\nrest = db[\"restaurants\"]\nrest.delete_many({})\n\nrest.insert_many([\n    {\"restaurant_id\": \"R1\", \"name\": \"Spice Hut\", \"establishment_year\": 2019, \"cuisine\": \"Indian\", \"score\": 92},\n    {\"restaurant_id\": \"R2\", \"name\": \"Pasta Point\", \"establishment_year\": 2015, \"cuisine\": \"Italian\", \"score\": 85},\n    {\"restaurant_id\": \"R3\", \"name\": \"Sushi Bay\", \"establishment_year\": 2019, \"cuisine\": \"Japanese\", \"score\": 95},\n    {\"restaurant_id\": \"R4\", \"name\": \"Burger Barn\", \"establishment_year\": 2020, \"cuisine\": \"American\", \"score\": 78},\n    {\"restaurant_id\": \"R5\", \"name\": \"Taco Town\", \"establishment_year\": 2012, \"cuisine\": \"Mexican\", \"score\": 91},\n])\n\nprint(\"i) All documents:\")\nfor r in rest.find({}, {\"_id\": 0}):\n    print(r)\n\nprint(\"ii) Only 4 fields:\")\nfor r in rest.find({}, {\"_id\": 0, \"restaurant_id\": 1, \"name\": 1, \"establishment_year\": 1, \"cuisine\": 1}):\n    print(r)\n\nprint(\"iii) Score greater than 90:\")\nfor r in rest.find({\"score\": {\"$gt\": 90}}, {\"_id\": 0}):\n    print(r)\n\nprint(\"iv) Names A to Z:\")\nfor r in rest.find({}, {\"_id\": 0, \"name\": 1}).sort(\"name\", ASCENDING):\n    print(r)\n\nrest.update_many({\"establishment_year\": 2019}, {\"$inc\": {\"score\": 2}})\nprint(\"v) Score of 2019 restaurants increased by 2 points.\")\n"
+ },
+ {
+  "file": "programs/python/practical/p54_mongodb_movies_collection.py",
+  "label": "Practical 54",
+  "question": "Write a Python program to connect to a MongoDB database and perform the following operations on a movies collection. Assume the collection contains fields such as title, writer, year, actors, and director. Perform the following operations: i) Display all documents. ii) Display all documents where the director is \"Raj Kapoor\". iii) Display all movies in which \"Amitabh Bachchan\" is included in the list of actors. iv) Display all movies released during the 1990s. v) Display all movies released before 2000 or after 2010. vi) Update selected documents by adding an additional field. vii) Delete a specified movie from the collection.",
+  "code": "# Program 54: MongoDB: movies collection\nfrom pymongo import MongoClient\n\nclient = MongoClient(\"mongodb://localhost:27017/\")\ndb = client[\"practicaldb\"]\nmovies = db[\"movies\"]\nmovies.delete_many({})\n\nmovies.insert_many([\n    {\"title\": \"Sunrise Story\", \"writer\": \"A. Writer\", \"year\": 1995, \"actors\": [\"Raj Kapoor\", \"Nargis\"], \"director\": \"Raj Kapoor\"},\n    {\"title\": \"Moon Dance\", \"writer\": \"B. Writer\", \"year\": 1978, \"actors\": [\"Amitabh Bachchan\", \"Rekha\"], \"director\": \"Mani Sen\"},\n    {\"title\": \"City Lights\", \"writer\": \"C. Writer\", \"year\": 1992, \"actors\": [\"Amitabh Bachchan\"], \"director\": \"Raj Kapoor\"},\n    {\"title\": \"Ocean Song\", \"writer\": \"D. Writer\", \"year\": 2005, \"actors\": [\"Sanjay Dutt\"], \"director\": \"Ravi Varma\"},\n    {\"title\": \"Old Village\", \"writer\": \"E. Writer\", \"year\": 2015, \"actors\": [\"Nana Patekar\"], \"director\": \"Ajay Rao\"},\n])\nprint(\"Sample data added. Change titles and names to your own movies if you like.\")\n\nprint(\"i) All documents:\")\nfor m in movies.find({}, {\"_id\": 0}):\n    print(m)\n\nprint(\"ii) Director is Raj Kapoor:\")\nfor m in movies.find({\"director\": \"Raj Kapoor\"}, {\"_id\": 0}):\n    print(m)\n\nprint(\"iii) Amitabh Bachchan in the actors list:\")\nfor m in movies.find({\"actors\": \"Amitabh Bachchan\"}, {\"_id\": 0}):\n    print(m)\n\nprint(\"iv) Released in the 1990s:\")\nfor m in movies.find({\"year\": {\"$gte\": 1990, \"$lte\": 1999}}, {\"_id\": 0}):\n    print(m)\n\nprint(\"v) Before 2000 OR after 2010:\")\nfor m in movies.find({\"$or\": [{\"year\": {\"$lt\": 2000}}, {\"year\": {\"$gt\": 2010}}]}, {\"_id\": 0}):\n    print(m)\n\nmovies.update_many({\"director\": \"Raj Kapoor\"}, {\"$set\": {\"rating\": 8}})\nprint(\"vi) Added a new field 'rating' to Raj Kapoor movies.\")\n\nmovies.delete_one({\"title\": \"Old Village\"})\nprint(\"vii) Deleted the movie 'Old Village'.\")\n"
+ },
+ {
+  "file": "programs/python/question-bank/qb01_shopping_bill_total_and_expensive_products_ab.py",
+  "label": "Question Bank 1",
+  "question": "A shopping application stores the prices of four products in a list. Write a Python program to calculate the total bill and display the names or positions of products whose prices exceed ₹1,000.",
+  "code": "# Question Bank Q 1: Shopping bill total and expensive products above 1000\nprices = [1200, 450, 1500, 800]\nnames = [\"TV\", \"Shoes\", \"Laptop\", \"Bag\"]\nprint(\"Total bill:\", sum(prices))\nfor i in range(len(prices)):\n    if prices[i] > 1000:\n        print(\"Expensive:\", names[i], \"at position\", i + 1)\n"
+ },
+ {
+  "file": "programs/python/question-bank/qb02_count_uppercase_lowercase_digits_and_special.py",
+  "label": "Question Bank 2",
+  "question": "Write a Python program to accept a sentence and count the number of uppercase letters, lowercase letters, digits, and special characters in it.",
+  "code": "# Question Bank Q 2: Count uppercase, lowercase, digits and special characters in a sentence\ns = input(\"Enter a sentence: \")\nupper = lower = digits = special = 0\nfor ch in s:\n    if ch.isupper():\n        upper += 1\n    elif ch.islower():\n        lower += 1\n    elif ch.isdigit():\n        digits += 1\n    elif not ch.isspace():\n        special += 1\nprint(\"Uppercase:\", upper)\nprint(\"Lowercase:\", lower)\nprint(\"Digits:\", digits)\nprint(\"Special:\", special)\n"
+ },
+ {
+  "file": "programs/python/question-bank/qb03_grade_distinction_first_class_pass_fail.py",
+  "label": "Question Bank 3",
+  "question": "A college assigns grades according to the following rules: marks of 75 and above – Distinction; 60–74 – First Class; 40–59 – Pass; below 40 – Fail. Write a Python program to accept marks and display the appropriate result.",
+  "code": "# Question Bank Q 3: Grade: Distinction, First Class, Pass, Fail\nmarks = float(input(\"Enter marks: \"))\nif marks >= 75:\n    print(\"Distinction\")\nelif marks >= 60:\n    print(\"First Class\")\nelif marks >= 40:\n    print(\"Pass\")\nelse:\n    print(\"Fail\")\n"
+ },
+ {
+  "file": "programs/python/question-bank/qb04_remove_duplicates_from_a_list_keeping_order_n.py",
+  "label": "Question Bank 4",
+  "question": "Write a Python program to remove duplicate values from a list while preserving the original order of the remaining elements. Do not use the function set()",
+  "code": "# Question Bank Q 4: Remove duplicates from a list keeping order (no set)\nnums = [1, 2, 2, 3, 1, 4]\nresult = []\nfor x in nums:\n    if x not in result:\n        result.append(x)\nprint(result)\n"
+ },
+ {
+  "file": "programs/python/question-bank/qb05_parking_fee_20_for_first_2_hours_10_per_extra.py",
+  "label": "Question Bank 5",
+  "question": "A parking facility charges ₹20 for the first two hours and ₹10 for every additional hour or part thereof. Write a Python program to calculate the parking fee for a given number of hours.",
+  "code": "# Question Bank Q 5: Parking fee: 20 for first 2 hours, 10 per extra hour or part\nimport math\nhours = float(input(\"Enter parking hours: \"))\nif hours <= 2:\n    fee = 20\nelse:\n    fee = 20 + 10 * math.ceil(hours - 2)\nprint(\"Parking fee: Rs.\", fee)\n"
+ },
+ {
+  "file": "programs/python/question-bank/qb06_sales_above_average_using_list_comprehension.py",
+  "label": "Question Bank 6",
+  "question": "Given a list of monthly sales figures, write a Python program using a list comprehension to create a new list containing only sales figures greater than the average sales.",
+  "code": "# Question Bank Q 6: Sales above average using list comprehension\nsales = [12000, 15000, 9000, 18000, 11000]\navg = sum(sales) / len(sales)\nabove = [s for s in sales if s > avg]\nprint(\"Average:\", avg)\nprint(\"Above average:\", above)\n"
+ },
+ {
+  "file": "programs/python/question-bank/qb07_attendance_eligible_or_not_eligible_count_eac.py",
+  "label": "Question Bank 7",
+  "question": "A college maintains attendance percentages for students in a list. Write a Python program to classify each student as Eligible if attendance is at least 75%, otherwise Not Eligible. Display the count of eligible and ineligible students.",
+  "code": "# Question Bank Q 7: Attendance: Eligible or Not Eligible, count each\nattendance = [80, 65, 75, 90, 50]\neligible = 0\nnot_eligible = 0\nfor a in attendance:\n    if a >= 75:\n        print(a, \"Eligible\")\n        eligible += 1\n    else:\n        print(a, \"Not Eligible\")\n        not_eligible += 1\nprint(\"Eligible count:\", eligible)\nprint(\"Not eligible count:\", not_eligible)\n"
+ },
+ {
+  "file": "programs/python/question-bank/qb08_multiplication_table_up_to_ending_multiplier.py",
+  "label": "Question Bank 8",
+  "question": "Write a Python program to generate a multiplication table for a number entered by the user. Allow the user to specify the ending multiplier and use a loop to display the table.",
+  "code": "# Question Bank Q 8: Multiplication table up to ending multiplier with while loop\nn = int(input(\"Enter number: \"))\nend = int(input(\"Enter ending multiplier: \"))\ni = 1\nwhile i <= end:\n    print(n, \"x\", i, \"=\", n * i)\n    i += 1\n"
+ },
+ {
+  "file": "programs/python/question-bank/qb09_products_with_stock_below_minimum_and_total_s.py",
+  "label": "Question Bank 9",
+  "question": "An online store maintains product codes and stock quantities in a dictionary. Write a Python program to display products with stock below a specified minimum quantity and calculate the total stock available.",
+  "code": "# Question Bank Q 9: Products with stock below minimum and total stock (dictionary)\nstock = {\"P101\": 25, \"P102\": 4, \"P103\": 12, \"P104\": 2}\nminimum = int(input(\"Minimum quantity: \"))\ntotal = 0\nfor code, qty in stock.items():\n    total += qty\n    if qty < minimum:\n        print(\"Low stock:\", code, qty)\nprint(\"Total stock:\", total)\n"
+ },
+ {
+  "file": "programs/python/question-bank/qb10_numbers_divisible_by_3_and_not_divisible_by_3.py",
+  "label": "Question Bank 10",
+  "question": "Write a Python program to accept a list of integers and create two separate lists using comprehensions: one containing numbers divisible by 3 and another containing numbers not divisible by 3.",
+  "code": "# Question Bank Q 10: Numbers divisible by 3 and not divisible by 3 (comprehensions)\nnums = [int(x) for x in input(\"Enter integers separated by space: \").split()]\ndiv3 = [x for x in nums if x % 3 == 0]\nnot_div3 = [x for x in nums if x % 3 != 0]\nprint(\"Divisible by 3:\", div3)\nprint(\"Not divisible by 3:\", not_div3)\n"
+ },
+ {
+  "file": "programs/python/question-bank/qb11_employee_bonus_based_on_years_of_service.py",
+  "label": "Question Bank 11",
+  "question": "A company calculates an employee's bonus based on years of service: below 3 years, no bonus; 3–5 years, 5% of salary; above 5 years, 10% of salary. Write a Python program to accept the salary and years of service and display the bonus and total salary.",
+  "code": "# Question Bank Q 11: Employee bonus based on years of service\nsalary = float(input(\"Enter salary: \"))\nyears = int(input(\"Enter years of service: \"))\nif years < 3:\n    bonus = 0\nelif years <= 5:\n    bonus = salary * 0.05\nelse:\n    bonus = salary * 0.10\nprint(\"Bonus:\", bonus)\nprint(\"Total salary:\", salary + bonus)\n"
+ },
+ {
+  "file": "programs/python/question-bank/qb12_numbers_100_to_500_divisible_by_both_6_and_8.py",
+  "label": "Question Bank 12",
+  "question": "Write a Python program to display all numbers between 100 and 500 that are divisible by both 6 and 8. Use a loop and appropriate conditional statements.",
+  "code": "# Question Bank Q 12: Numbers 100 to 500 divisible by both 6 and 8\nfor n in range(100, 501):\n    if n % 6 == 0 and n % 8 == 0:\n        print(n, end=\" \")\n"
+ },
+ {
+  "file": "programs/python/question-bank/qb13_five_subject_marks_total_percentage_pass_or_f.py",
+  "label": "Question Bank 13",
+  "question": "A student enters marks for five subjects. Write a Python program to calculate the total and percentage and display whether the student has passed or failed. Assume a student must score at least 40 marks in every subject to pass.",
+  "code": "# Question Bank Q 13: Five subject marks: total, percentage, pass or fail\nmarks = []\nfor i in range(5):\n    marks.append(float(input(f\"Marks of subject {i + 1}: \")))\ntotal = sum(marks)\npercentage = total / 5\nif all(m >= 40 for m in marks):\n    print(\"PASS\")\nelse:\n    print(\"FAIL\")\nprint(\"Total:\", total)\nprint(\"Percentage:\", percentage)\n"
+ },
+ {
+  "file": "programs/python/question-bank/qb14_dictionary_from_two_lists_subjects_with_marks.py",
+  "label": "Question Bank 14",
+  "question": "Write a Python program to create a dictionary from two lists: one containing subject names and the other containing corresponding marks. Display the subjects in which the student has scored more than 70 marks.",
+  "code": "# Question Bank Q 14: Dictionary from two lists, subjects with marks above 70\nsubjects = [\"Maths\", \"Python\", \"English\", \"DSA\", \"Biology\"]\nmarks = [78, 65, 85, 72, 55]\nresult = dict(zip(subjects, marks))\nfor sub, m in result.items():\n    if m > 70:\n        print(sub, m)\n"
+ },
+ {
+  "file": "programs/python/question-bank/qb15_check_whether_a_number_is_prime.py",
+  "label": "Question Bank 15",
+  "question": "Write a Python program to check whether a given number is prime.",
+  "code": "# Question Bank Q 15: Check whether a number is prime\nn = int(input(\"Enter a number: \"))\nprime = n > 1\nfor d in range(2, int(n ** 0.5) + 1):\n    if n % d == 0:\n        prime = False\n        break\nprint(\"Prime\" if prime else \"Not prime\")\n"
+ },
+ {
+  "file": "programs/python/question-bank/qb16_count_uppercase_lowercase_digits_and_special.py",
+  "label": "Question Bank 16",
+  "question": "Write a Python program to count uppercase letters, lowercase letters, digits, and special characters in a string.",
+  "code": "# Question Bank Q 16: Count uppercase, lowercase, digits and special characters in a string\ndef count_chars(text):\n    upper = lower = digits = special = 0\n    for ch in text:\n        if ch.isupper():\n            upper += 1\n        elif ch.islower():\n            lower += 1\n        elif ch.isdigit():\n            digits += 1\n        elif not ch.isspace():\n            special += 1\n    return upper, lower, digits, special\n\nu, l, d, s = count_chars(input(\"Enter a string: \"))\nprint(\"Uppercase:\", u, \"Lowercase:\", l, \"Digits:\", d, \"Special:\", s)\n"
+ },
+ {
+  "file": "programs/python/question-bank/qb17_largest_of_three_numbers_using_conditional_st.py",
+  "label": "Question Bank 17",
+  "question": "Write a Python program to find the largest of three numbers using conditional statements.",
+  "code": "# Question Bank Q 17: Largest of three numbers using conditional statements\na = int(input(\"Enter first number: \"))\nb = int(input(\"Enter second number: \"))\nc = int(input(\"Enter third number: \"))\nif a >= b and a >= c:\n    print(\"Largest:\", a)\nelif b >= a and b >= c:\n    print(\"Largest:\", b)\nelse:\n    print(\"Largest:\", c)\n"
+ },
+ {
+  "file": "programs/python/question-bank/qb18_reverse_a_string_without_slicing.py",
+  "label": "Question Bank 18",
+  "question": "Write a Python program to reverse a string without using slicing.",
+  "code": "# Question Bank Q 18: Reverse a string without slicing\ns = input(\"Enter string: \")\nr = \"\"\nfor ch in s:\n    r = ch + r\nprint(r)\n"
+ },
+ {
+  "file": "programs/python/question-bank/qb19_dictionary_of_three_products_and_update_one_p.py",
+  "label": "Question Bank 19",
+  "question": "Write a Python program to create a dictionary containing three products and their prices, then update the price of one product.",
+  "code": "# Question Bank Q 19: Dictionary of three products and update one price\nproducts = {\"Pen\": 10, \"Book\": 50, \"Bag\": 300}\nprint(\"Before:\", products)\nproducts[\"Book\"] = 60\nprint(\"After:\", products)\n"
+ },
+ {
+  "file": "programs/python/question-bank/qb20_numbers_1_to_50_divisible_by_both_3_and_5.py",
+  "label": "Question Bank 20",
+  "question": "Write a Python program to display numbers from 1 to 50 that are divisible by both 3 and 5.",
+  "code": "# Question Bank Q 20: Numbers 1 to 50 divisible by both 3 and 5\nfor n in range(1, 51):\n    if n % 3 == 0 and n % 5 == 0:\n        print(n, end=\" \")\n"
+ },
+ {
+  "file": "programs/python/question-bank/qb21_armstrong_number_check.py",
+  "label": "Question Bank 21",
+  "question": "Write a Python program to accept a number and check whether it is an Armstrong number.",
+  "code": "# Question Bank Q 21: Armstrong number check\nn = int(input(\"Enter a number: \"))\ndigits = str(n)\npower = len(digits)\ntotal = 0\nfor d in digits:\n    total += int(d) ** power\nif total == n:\n    print(\"Armstrong number\")\nelse:\n    print(\"Not an Armstrong number\")\n"
+ },
+ {
+  "file": "programs/python/question-bank/qb22_swap_two_numbers_stored_in_a_list_without_thi.py",
+  "label": "Question Bank 22",
+  "question": "Write a Python program to swap two numbers stored in a list without using a third variable.",
+  "code": "# Question Bank Q 22: Swap two numbers stored in a list without third variable\nnums = [5, 9]\nprint(\"Before:\", nums)\nnums[0], nums[1] = nums[1], nums[0]\nprint(\"After:\", nums)\n"
+ },
+ {
+  "file": "programs/python/question-bank/qb23_words_with_more_than_two_vowels.py",
+  "label": "Question Bank 23",
+  "question": "Write a Python program to accept a sentence and display the words having more than two vowels.",
+  "code": "# Question Bank Q 23: Words with more than two vowels\nsentence = input(\"Enter a sentence: \")\nfor word in sentence.split():\n    count = 0\n    for ch in word.lower():\n        if ch in \"aeiou\":\n            count += 1\n    if count > 2:\n        print(word)\n"
+ },
+ {
+  "file": "programs/python/question-bank/qb24_find_all_occurrences_of_substring_and_startin.py",
+  "label": "Question Bank 24",
+  "question": "Write a Python program to find all occurrences of a given substring in a string and display their starting indices.",
+  "code": "# Question Bank Q 24: Find all occurrences of substring and starting indices\ntext = input(\"Enter text: \")\nsub = input(\"Enter substring: \")\nfound = False\nfor i in range(len(text) - len(sub) + 1):\n    if text[i:i + len(sub)] == sub:\n        print(\"Found at index\", i)\n        found = True\nif not found:\n    print(\"Substring not found\")\n"
+ },
+ {
+  "file": "programs/python/question-bank/qb25_even_and_odd_numbers_in_separate_lists_list_c.py",
+  "label": "Question Bank 25",
+  "question": "Write a Python program to accept a list of numbers and display the even and odd numbers in separate lists using list comprehension.",
+  "code": "# Question Bank Q 25: Even and odd numbers in separate lists (list comprehension)\nnums = [int(x) for x in input(\"Enter numbers separated by space: \").split()]\nevens = [x for x in nums if x % 2 == 0]\nodds = [x for x in nums if x % 2 != 0]\nprint(\"Even:\", evens)\nprint(\"Odd:\", odds)\n"
+ },
+ {
+  "file": "programs/python/question-bank/qb26_five_marks_in_a_list_total_percentage_and_gra.py",
+  "label": "Question Bank 26",
+  "question": "Write a Python program to accept marks of five subjects in a list and calculate the total, percentage, and grade using conditional statements.",
+  "code": "# Question Bank Q 26: Five marks in a list: total, percentage and grade\nmarks = []\nfor i in range(5):\n    marks.append(int(input(\"Marks of subject \" + str(i + 1) + \": \")))\ntotal = sum(marks)\npercentage = total / 5\nif percentage >= 75:\n    grade = \"A\"\nelif percentage >= 60:\n    grade = \"B\"\nelif percentage >= 40:\n    grade = \"C\"\nelse:\n    grade = \"F\"\nprint(\"Total:\", total)\nprint(\"Percentage:\", percentage)\nprint(\"Grade:\", grade)\n"
+ },
+ {
+  "file": "programs/python/question-bank/qb27_character_frequency_in_a_string_using_a_dicti.py",
+  "label": "Question Bank 27",
+  "question": "Write a Python program to count the frequency of each character in a given string and store the results in a dictionary.",
+  "code": "# Question Bank Q 27: Character frequency in a string using a dictionary\ntext = input(\"Enter a string: \")\nfreq = {}\nfor ch in text:\n    freq[ch] = freq.get(ch, 0) + 1\nprint(freq)\n"
+ },
+ {
+  "file": "programs/python/question-bank/qb28_remove_duplicate_elements_keeping_original_or.py",
+  "label": "Question Bank 28",
+  "question": "Write a Python program to remove duplicate elements from a list while preserving the original order.",
+  "code": "# Question Bank Q 28: Remove duplicate elements keeping original order\nnums = [4, 5, 4, 6, 5, 7]\nunique = list(dict.fromkeys(nums))\nprint(unique)\n"
+ },
+ {
+  "file": "programs/python/question-bank/qb29_common_and_distinct_elements_of_two_sets.py",
+  "label": "Question Bank 29",
+  "question": "Write a Python program to find the common elements and distinct elements of two sets.",
+  "code": "# Question Bank Q 29: Common and distinct elements of two sets\na = {1, 2, 3, 4}\nb = {3, 4, 5, 6}\nprint(\"Common elements:\", a & b)\nprint(\"Distinct elements (in one set only):\", a ^ b)\n"
+ },
+ {
+  "file": "programs/python/question-bank/qb30_employee_with_highest_salary_using_a_dictiona.py",
+  "label": "Question Bank 30",
+  "question": "Write a Python program to accept a list of employee names and salaries, store them in a dictionary, and display the employee with the highest salary.",
+  "code": "# Question Bank Q 30: Employee with highest salary using a dictionary\nn = int(input(\"How many employees? \"))\nemployees = {}\nfor i in range(n):\n    name = input(\"Employee name: \")\n    salary = float(input(\"Salary: \"))\n    employees[name] = salary\ntop = max(employees, key=employees.get)\nprint(\"Highest salary:\", top, employees[top])\n"
+ },
+ {
+  "file": "programs/python/question-bank/qb31_multiplication_table_for_a_number_using_for_l.py",
+  "label": "Question Bank 31",
+  "question": "Write a Python program to generate a multiplication table for a given number using a for loop.",
+  "code": "# Question Bank Q 31: Multiplication table for a number using for loop\nn = int(input(\"Enter number: \"))\nfor i in range(1, 11):\n    print(n, \"x\", i, \"=\", n * i)\n"
+ },
+ {
+  "file": "programs/python/question-bank/qb32_sum_of_digits_repeatedly_until_single_digit.py",
+  "label": "Question Bank 32",
+  "question": "Write a Python program to calculate the sum of digits of a number repeatedly until a single-digit result is obtained.",
+  "code": "# Question Bank Q 32: Sum of digits repeatedly until single digit\nn = int(input(\"Enter a number: \"))\nwhile n >= 10:\n    total = 0\n    for d in str(n):\n        total += int(d)\n    n = total\nprint(\"Single digit result:\", n)\n"
+ }
+]

@@ -1,0 +1,586 @@
+{
+ "programs/python/practical/p01_gcd_of_two_numbers_no_built_in_function.py": {
+  "label": "Practical 1",
+  "question": "Write a Python program to compute the Greatest Common Divisor (GCD) of two numbers without using any built-in function."
+ },
+ "programs/python/practical/p02_prime_numbers_from_3_to_1000.py": {
+  "label": "Practical 2",
+  "question": "Write a Python program to print all prime numbers in the interval from 3 to 1000, including both 3 and 1000."
+ },
+ "programs/python/practical/p03_factorial_of_a_number.py": {
+  "label": "Practical 3",
+  "question": "Write a Python program to find the factorial of a given number."
+ },
+ "programs/python/practical/p04_pattern_a_a_b_a_b_c_a_b_c_d_a_b_c_d_e.py": {
+  "label": "Practical 4",
+  "question": "Write a Python program to print the following pattern: A A B A B C A B C D A B C D E"
+ },
+ "programs/python/practical/p05_numbers_2000_to_3200_divisible_by_7_but_not_b.py": {
+  "label": "Practical 5",
+  "question": "Write a Python program to find and display all numbers between 2000 and 3200 (both inclusive) that are divisible by 7 but are not multiples of 5."
+ },
+ "programs/python/practical/p06_string_of_10_characters_5_same_letters_in_a_r.py": {
+  "label": "Practical 6",
+  "question": "Write a Python program to accept a string of exactly 10 characters from the user and print True if any character occurs consecutively five times in the string; otherwise, print False."
+ },
+ "programs/python/practical/p07_five_commonly_used_string_methods.py": {
+  "label": "Practical 7",
+  "question": "Write a Python program to demonstrate any five commonly used string methods with suitable examples."
+ },
+ "programs/python/practical/p08_five_commonly_used_list_methods.py": {
+  "label": "Practical 8",
+  "question": "Write a Python program to demonstrate any five commonly used list methods with suitable examples."
+ },
+ "programs/python/practical/p09_five_commonly_used_tuple_operations.py": {
+  "label": "Practical 9",
+  "question": "Write a Python program to demonstrate any five commonly used tuple operations or built-in functions with suitable examples."
+ },
+ "programs/python/practical/p10_five_commonly_used_dictionary_methods.py": {
+  "label": "Practical 10",
+  "question": "Write a Python program to demonstrate any five commonly used dictionary methods with suitable examples."
+ },
+ "programs/python/practical/p11_sum_and_product_of_all_elements_in_a_list.py": {
+  "label": "Practical 11",
+  "question": "Write a Python program to find the sum and product of all elements in a given list."
+ },
+ "programs/python/practical/p12_common_elements_in_two_lists.py": {
+  "label": "Practical 12",
+  "question": "Write a Python program to find and display the common elements present in two given lists."
+ },
+ "programs/python/practical/p13_union_intersection_difference_symmetric_diffe.py": {
+  "label": "Practical 13",
+  "question": "Write a Python program to create two sets and find their union, intersection, difference, and symmetric difference using both set methods and set operators."
+ },
+ "programs/python/practical/p14_sort_a_dictionary_by_keys_and_by_values.py": {
+  "label": "Practical 14",
+  "question": "Write a Python program to sort a dictionary by its keys and by its values in ascending order."
+ },
+ "programs/python/practical/p15_count_each_character_in_a_string_using_a_dict.py": {
+  "label": "Practical 15",
+  "question": "Write a Python program to count the frequency of each character in a given string and store the results in a dictionary."
+ },
+ "programs/python/practical/p16_change_the_last_character_of_each_word_to_upp.py": {
+  "label": "Practical 16",
+  "question": "Write a Python program to convert the last character of each word in a given string to uppercase. Input:python is programming language Output: pythoN iS programminG languagE"
+ },
+ "programs/python/practical/p17_keep_only_the_all_digit_items_and_convert_to.py": {
+  "label": "Practical 17",
+  "question": "Write a Python program using list comprehension to create a separate list containing only those elements from the given list that consist entirely of digits. Convert the selected elements into integers. Input: input_list = ['hello', 'm', '44', 'welcome99', '360'] Output: [44, 360]"
+ },
+ "programs/python/practical/p18_dictionary_of_numbers_1_to_10_and_their_cubes.py": {
+  "label": "Practical 18",
+  "question": "Using dictionary comprehension, create a dictionary containing the numbers from 1 to 10 as keys and their cubes as values. Expected Output:{1: 1, 2: 8, 3: 27, ..., 10: 1000}"
+ },
+ "programs/python/practical/p19_list_of_1_to_20_and_only_the_even_numbers.py": {
+  "label": "Practical 19",
+  "question": "Write a Python program to create a list of numbers from 1 to 20 and create a new list containing only the even numbers using list comprehension."
+ },
+ "programs/python/practical/p20_sort_tuples_name_age_height_by_name_then_age.py": {
+  "label": "Practical 20",
+  "question": "Write a Python program to sort a list of tuples containing (name, age, height) in ascending order. The tuples should be sorted using the following priority: 1. Sort by name. 2. If the names are the same, sort by age. 3. If both name and age are the same, sort by height. Accept the tuples from the user."
+ },
+ "programs/python/practical/p21_word_frequency_keys_sorted_alphabetically.py": {
+  "label": "Practical 21",
+  "question": "Write a Python program to compute the frequency of each word in a given input text. Store the word frequencies in a dictionary and display the dictionary after sorting the keys in alphanumeric order."
+ },
+ "programs/python/practical/p22_pairs_of_indices_whose_values_add_up_to_targe.py": {
+  "label": "Practical 22",
+  "question": "Write a Python program to find all pairs of indices of elements in a given list whose values add up to a specified target value. Input: numbers = [10, 20, 10, 40, 50, 60, 70] target = 50 Expected Output: (0, 3) (2, 3)"
+ },
+ "programs/python/practical/p23_student_loan_eligibility_question_statement_o.py": {
+  "label": "Practical 23",
+  "question": "A government wants to provide student loans to eligible students. A student is eligible if their age is between 17 and 21 years (inclusive) and their academic score is at least 80%."
+ },
+ "programs/python/practical/p24_accept_name_age_marks_and_check_loan_eligibil.py": {
+  "label": "Practical 24",
+  "question": "Write a Python program to accept the student's name, age, and academic marks and display whether the student is eligible for the loan."
+ },
+ "programs/python/practical/p25_reverse_each_word_keep_the_word_order.py": {
+  "label": "Practical 25",
+  "question": "Write a Python function that accepts a string from the user and reverses each word of the string without changing the order of the words. Input: Python is easy Output: nohtyP si ysae"
+ },
+ "programs/python/practical/p26_add_two_matrices_using_lists.py": {
+  "label": "Practical 26",
+  "question": "Write a Python program to add two matrices using lists. Accept the elements of both matrices from the user and display the resulting matrix."
+ },
+ "programs/python/practical/p27_generator_function_my_range_start_stop_step.py": {
+  "label": "Practical 27",
+  "question": "Write a generator function my_range(start, stop, step) that accepts three arguments and generates numbers in the same manner as the built-in range() function."
+ },
+ "programs/python/practical/p28_unique_keep_only_unique_items_in_original_ord.py": {
+  "label": "Practical 28",
+  "question": "Write a Python function unique() that accepts a list and returns a new list containing only the unique elements, preserving their original order."
+ },
+ "programs/python/practical/p29_reverse_reverse_a_list_without_reverse_or_sli.py": {
+  "label": "Practical 29",
+  "question": "Write a Python function reverse() to reverse a list without using the built-in reverse() method or slicing."
+ },
+ "programs/python/practical/p30_print_the_longer_of_two_strings.py": {
+  "label": "Practical 30",
+  "question": "Define a Python function that accepts two strings as input and prints the string with the greater length. If both strings have the same length, print both strings on separate lines."
+ },
+ "programs/python/practical/p31_recursive_fibonacci_first_n_terms.py": {
+  "label": "Practical 31",
+  "question": "Write a recursive Python function to generate and display the first n terms of the Fibonacci sequence. Input: 7 Output: 0 1 1 2 3 5 8"
+ },
+ "programs/python/practical/p32_function_is_prime_n_returns_true_or_false.py": {
+  "label": "Practical 32",
+  "question": "Write a Python function that accepts an integer as an argument and returns True if the number is prime; otherwise, it returns False."
+ },
+ "programs/python/practical/p33_library_class_read_compute_fine_display.py": {
+  "label": "Practical 33",
+  "question": "Create a Python class named Library with the following data attributes: Accession Number Title Author Publisher The class should contain the following methods: read() – to accept the accession number, title, author, and publisher compute() – to accept the number of days the book is overdue and calculate the fine at the rate of ₹5 per day display() – to display the book details and the calculated fine"
+ },
+ "programs/python/practical/p34_investment_class_value_after_n_years.py": {
+  "label": "Practical 34",
+  "question": "Write a Python class named Investment with attributes principal and interest. The constructor should initialize these attributes. Define a method value_after(n) that returns the value of the investment after n years using the formula: Value = P × (1 + i)^n where P is the principal amount and i is the interest rate"
+ },
+ "programs/python/practical/p35_product_class_with_discount_and_stock_update.py": {
+  "label": "Practical 35",
+  "question": "Write a Python class named Product with the following attributes: name – name of the product amount – number of items available in stock price – regular price of one item Define the following methods: i) get_price(quantity) – returns the total cost of purchasing the specified quantity using these discount rules: a) Less than 10 items: No discount b) 10 to 99 items: 10% discount c) 100 or more items: 20% discount ii) make_purchase(quantity) – decreases the stock quantity by the purchased quantity."
+ },
+ "programs/python/practical/p36_class_with_getstring_and_printstring_in_upper.py": {
+  "label": "Practical 36",
+  "question": "Define a Python class with the following two methods: a. getString() – to accept a string from the user. b. printString() – to display the string in uppercase"
+ },
+ "programs/python/practical/p37_circle_class_area_and_perimeter.py": {
+  "label": "Practical 37",
+  "question": "Write a Python class named Circle that is initialized with a radius and contains two methods to calculate and display the area and perimeter of the circle."
+ },
+ "programs/python/practical/p38_shape_and_square_inheritance.py": {
+  "label": "Practical 38",
+  "question": "Define a Python class named Shape and a subclass named Square. The Square class should have an __init__() method that accepts the side length. Both classes should have an area() method. The area() method of Shape should return 0 by default, while the area() method of Square should return the area of the square."
+ },
+ "programs/python/practical/p39_password_validation_with_rules.py": {
+  "label": "Practical 39",
+  "question": "Write a Python program to validate a password entered by the user using the following rules: • It must contain at least one lowercase letter [a-z]. • It must contain at least one uppercase letter [A-Z]. • It must contain at least one digit [0-9]. • It must contain at least one special character from [$#@]. • Minimum length: 6 characters • Maximum length: 16 characters. Display whether the password is valid or invalid."
+ },
+ "programs/python/practical/p40_email_validation_using_regular_expressions.py": {
+  "label": "Practical 40",
+  "question": "Write a Python program using Regular Expressions to validate an email address. The program should accept an email address from the user and display whether it is valid or invalid."
+ },
+ "programs/python/practical/p41_10_digit_mobile_number_starts_with_7_8_or_9.py": {
+  "label": "Practical 41",
+  "question": "Write a Python program using Regular Expressions to validate a 10-digit mobile number. Rules: 1. The number must contain exactly 10 digits. 2. The first digit must be 7, 8, or 9. Display whether the entered mobile number is valid or invalid."
+ },
+ "programs/python/practical/p42_identifier_validation_using_regular_expressio.py": {
+  "label": "Practical 42",
+  "question": "Write a Python program using Regular Expressions to validate an identifier according to the following rules: 1. Allowed characters are a-z, A-Z, 0-9, and #. 2. The first character must be a lowercase alphabet from a to k. 3. The second character must be a digit divisible by 3. 4. The identifier must contain at least 2 characters. Display whether the entered string is a valid identifier or not."
+ },
+ "programs/python/practical/p43_exception_when_employee_name_is_not_in_the_li.py": {
+  "label": "Practical 43",
+  "question": "Write a Python program to raise and handle an exception if the user enters an employee name that is not present in a predefined list of employees."
+ },
+ "programs/python/practical/p44_voting_eligibility_with_exception_handling.py": {
+  "label": "Practical 44",
+  "question": "Write a Python program to accept the age of a person and check whether the person is eligible to vote. Raise and handle an exception if the age is negative or the person is not eligible to vote."
+ },
+ "programs/python/practical/p45_password_length_exception.py": {
+  "label": "Practical 45",
+  "question": "Write a Python program to accept a password from the user and raise and handle an exception if the password length is not within the specified valid range."
+ },
+ "programs/python/practical/p46_thread_synchronization_using_rlock_factorials.py": {
+  "label": "Practical 46",
+  "question": "Write a Python program to demonstrate thread synchronization using RLock. Accept two numbers from the user and calculate their factorials using two threads while ensuring proper synchronization."
+ },
+ "programs/python/practical/p47_one_thread_for_square_one_thread_for_factoria.py": {
+  "label": "Practical 47",
+  "question": "Write a Python multithreading program in which one thread calculates the square of a number and another thread calculates the factorial of a number. Display the results and the total execution time."
+ },
+ "programs/python/practical/p48_user_defined_exception_noteligiblefordrivingl.py": {
+  "label": "Practical 48",
+  "question": "Write a Python program to create and use a user-defined exception named NotEligibleForDrivingLicense. Accept the user's age and raise this exception if the age is less than 18."
+ },
+ "programs/python/practical/p49_check_prime_with_invalid_input_handling.py": {
+  "label": "Practical 49",
+  "question": "Write a Python program to check whether a given number is prime or not. Handle invalid input using an appropriate exception."
+ },
+ "programs/python/practical/p50_division_with_valueerror_and_zerodivisionerro.py": {
+  "label": "Practical 50",
+  "question": "Write a Python program to accept two numbers from the user and perform division. Handle ValueError if the user enters nonnumeric input and ZeroDivisionError if the second number is zero."
+ },
+ "programs/python/practical/p51_mongodb_book_collection_create_insert_find_up.py": {
+  "label": "Practical 51",
+  "question": "Write a Python program to connect to a MongoDB database and perform the following operations on a Book collection. The collection should contain the following fields: • Book_name • Book_code • Book_author • Book_price • Book_publication_year Perform the following operations: i) Create the Book collection. ii) Insert five documents. iii) Find and display books whose price is between ₹500 and ₹800. iv) Update the price of the book \"Python Programming\" to ₹1000. v) Display all books sorted by publication year."
+ },
+ "programs/python/practical/p52_mongodb_students_collection.py": {
+  "label": "Practical 52",
+  "question": "Write a Python program to connect to MongoDB and perform the following operations on a students collection: i) Insert at least five student documents containing roll_no, name, course, and marks. ii) Display students whose marks are greater than 75. iii) Display only the name and marks fields. iv) Sort students by marks in descending order. v) Count the total number of students."
+ },
+ "programs/python/practical/p53_mongodb_restaurants_collection.py": {
+  "label": "Practical 53",
+  "question": "Write a Python program to connect to a MongoDB database and perform the following operations on a restaurants collection. Assume a suitable document structure containing fields such as restaurant_id, name, establishment_year, cuisine, and score. Perform the following operations: i) Display all documents in the restaurants collection. ii) Display only the fields restaurant_id, name, establishment_year, and cuisine. iii) Find and display restaurants that have a score greater than 90. iv) Display restaurant names in ascending order. v) Update the score of restaurants having an establishment year of 2019."
+ },
+ "programs/python/practical/p54_mongodb_movies_collection.py": {
+  "label": "Practical 54",
+  "question": "Write a Python program to connect to a MongoDB database and perform the following operations on a movies collection. Assume the collection contains fields such as title, writer, year, actors, and director. Perform the following operations: i) Display all documents. ii) Display all documents where the director is \"Raj Kapoor\". iii) Display all movies in which \"Amitabh Bachchan\" is included in the list of actors. iv) Display all movies released during the 1990s. v) Display all movies released before 2000 or after 2010. vi) Update selected documents by adding an additional field. vii) Delete a specified movie from the collection."
+ },
+ "programs/python/question-bank/qb01_shopping_bill_total_and_expensive_products_ab.py": {
+  "label": "Question Bank 1",
+  "question": "A shopping application stores the prices of four products in a list. Write a Python program to calculate the total bill and display the names or positions of products whose prices exceed ₹1,000."
+ },
+ "programs/python/question-bank/qb02_count_uppercase_lowercase_digits_and_special.py": {
+  "label": "Question Bank 2",
+  "question": "Write a Python program to accept a sentence and count the number of uppercase letters, lowercase letters, digits, and special characters in it."
+ },
+ "programs/python/question-bank/qb03_grade_distinction_first_class_pass_fail.py": {
+  "label": "Question Bank 3",
+  "question": "A college assigns grades according to the following rules: marks of 75 and above – Distinction; 60–74 – First Class; 40–59 – Pass; below 40 – Fail. Write a Python program to accept marks and display the appropriate result."
+ },
+ "programs/python/question-bank/qb04_remove_duplicates_from_a_list_keeping_order_n.py": {
+  "label": "Question Bank 4",
+  "question": "Write a Python program to remove duplicate values from a list while preserving the original order of the remaining elements. Do not use the function set()"
+ },
+ "programs/python/question-bank/qb05_parking_fee_20_for_first_2_hours_10_per_extra.py": {
+  "label": "Question Bank 5",
+  "question": "A parking facility charges ₹20 for the first two hours and ₹10 for every additional hour or part thereof. Write a Python program to calculate the parking fee for a given number of hours."
+ },
+ "programs/python/question-bank/qb06_sales_above_average_using_list_comprehension.py": {
+  "label": "Question Bank 6",
+  "question": "Given a list of monthly sales figures, write a Python program using a list comprehension to create a new list containing only sales figures greater than the average sales."
+ },
+ "programs/python/question-bank/qb07_attendance_eligible_or_not_eligible_count_eac.py": {
+  "label": "Question Bank 7",
+  "question": "A college maintains attendance percentages for students in a list. Write a Python program to classify each student as Eligible if attendance is at least 75%, otherwise Not Eligible. Display the count of eligible and ineligible students."
+ },
+ "programs/python/question-bank/qb08_multiplication_table_up_to_ending_multiplier.py": {
+  "label": "Question Bank 8",
+  "question": "Write a Python program to generate a multiplication table for a number entered by the user. Allow the user to specify the ending multiplier and use a loop to display the table."
+ },
+ "programs/python/question-bank/qb09_products_with_stock_below_minimum_and_total_s.py": {
+  "label": "Question Bank 9",
+  "question": "An online store maintains product codes and stock quantities in a dictionary. Write a Python program to display products with stock below a specified minimum quantity and calculate the total stock available."
+ },
+ "programs/python/question-bank/qb10_numbers_divisible_by_3_and_not_divisible_by_3.py": {
+  "label": "Question Bank 10",
+  "question": "Write a Python program to accept a list of integers and create two separate lists using comprehensions: one containing numbers divisible by 3 and another containing numbers not divisible by 3."
+ },
+ "programs/python/question-bank/qb11_employee_bonus_based_on_years_of_service.py": {
+  "label": "Question Bank 11",
+  "question": "A company calculates an employee's bonus based on years of service: below 3 years, no bonus; 3–5 years, 5% of salary; above 5 years, 10% of salary. Write a Python program to accept the salary and years of service and display the bonus and total salary."
+ },
+ "programs/python/question-bank/qb12_numbers_100_to_500_divisible_by_both_6_and_8.py": {
+  "label": "Question Bank 12",
+  "question": "Write a Python program to display all numbers between 100 and 500 that are divisible by both 6 and 8. Use a loop and appropriate conditional statements."
+ },
+ "programs/python/question-bank/qb13_five_subject_marks_total_percentage_pass_or_f.py": {
+  "label": "Question Bank 13",
+  "question": "A student enters marks for five subjects. Write a Python program to calculate the total and percentage and display whether the student has passed or failed. Assume a student must score at least 40 marks in every subject to pass."
+ },
+ "programs/python/question-bank/qb14_dictionary_from_two_lists_subjects_with_marks.py": {
+  "label": "Question Bank 14",
+  "question": "Write a Python program to create a dictionary from two lists: one containing subject names and the other containing corresponding marks. Display the subjects in which the student has scored more than 70 marks."
+ },
+ "programs/python/question-bank/qb15_check_whether_a_number_is_prime.py": {
+  "label": "Question Bank 15",
+  "question": "Write a Python program to check whether a given number is prime."
+ },
+ "programs/python/question-bank/qb16_count_uppercase_lowercase_digits_and_special.py": {
+  "label": "Question Bank 16",
+  "question": "Write a Python program to count uppercase letters, lowercase letters, digits, and special characters in a string."
+ },
+ "programs/python/question-bank/qb17_largest_of_three_numbers_using_conditional_st.py": {
+  "label": "Question Bank 17",
+  "question": "Write a Python program to find the largest of three numbers using conditional statements."
+ },
+ "programs/python/question-bank/qb18_reverse_a_string_without_slicing.py": {
+  "label": "Question Bank 18",
+  "question": "Write a Python program to reverse a string without using slicing."
+ },
+ "programs/python/question-bank/qb19_dictionary_of_three_products_and_update_one_p.py": {
+  "label": "Question Bank 19",
+  "question": "Write a Python program to create a dictionary containing three products and their prices, then update the price of one product."
+ },
+ "programs/python/question-bank/qb20_numbers_1_to_50_divisible_by_both_3_and_5.py": {
+  "label": "Question Bank 20",
+  "question": "Write a Python program to display numbers from 1 to 50 that are divisible by both 3 and 5."
+ },
+ "programs/python/question-bank/qb21_armstrong_number_check.py": {
+  "label": "Question Bank 21",
+  "question": "Write a Python program to accept a number and check whether it is an Armstrong number."
+ },
+ "programs/python/question-bank/qb22_swap_two_numbers_stored_in_a_list_without_thi.py": {
+  "label": "Question Bank 22",
+  "question": "Write a Python program to swap two numbers stored in a list without using a third variable."
+ },
+ "programs/python/question-bank/qb23_words_with_more_than_two_vowels.py": {
+  "label": "Question Bank 23",
+  "question": "Write a Python program to accept a sentence and display the words having more than two vowels."
+ },
+ "programs/python/question-bank/qb24_find_all_occurrences_of_substring_and_startin.py": {
+  "label": "Question Bank 24",
+  "question": "Write a Python program to find all occurrences of a given substring in a string and display their starting indices."
+ },
+ "programs/python/question-bank/qb25_even_and_odd_numbers_in_separate_lists_list_c.py": {
+  "label": "Question Bank 25",
+  "question": "Write a Python program to accept a list of numbers and display the even and odd numbers in separate lists using list comprehension."
+ },
+ "programs/python/question-bank/qb26_five_marks_in_a_list_total_percentage_and_gra.py": {
+  "label": "Question Bank 26",
+  "question": "Write a Python program to accept marks of five subjects in a list and calculate the total, percentage, and grade using conditional statements."
+ },
+ "programs/python/question-bank/qb27_character_frequency_in_a_string_using_a_dicti.py": {
+  "label": "Question Bank 27",
+  "question": "Write a Python program to count the frequency of each character in a given string and store the results in a dictionary."
+ },
+ "programs/python/question-bank/qb28_remove_duplicate_elements_keeping_original_or.py": {
+  "label": "Question Bank 28",
+  "question": "Write a Python program to remove duplicate elements from a list while preserving the original order."
+ },
+ "programs/python/question-bank/qb29_common_and_distinct_elements_of_two_sets.py": {
+  "label": "Question Bank 29",
+  "question": "Write a Python program to find the common elements and distinct elements of two sets."
+ },
+ "programs/python/question-bank/qb30_employee_with_highest_salary_using_a_dictiona.py": {
+  "label": "Question Bank 30",
+  "question": "Write a Python program to accept a list of employee names and salaries, store them in a dictionary, and display the employee with the highest salary."
+ },
+ "programs/python/question-bank/qb31_multiplication_table_for_a_number_using_for_l.py": {
+  "label": "Question Bank 31",
+  "question": "Write a Python program to generate a multiplication table for a given number using a for loop."
+ },
+ "programs/python/question-bank/qb32_sum_of_digits_repeatedly_until_single_digit.py": {
+  "label": "Question Bank 32",
+  "question": "Write a Python program to calculate the sum of digits of a number repeatedly until a single-digit result is obtained."
+ },
+ "programs/dsa/d01_insert_an_element_at_a_given_position_in_an_a.py": {
+  "label": "DSA 1",
+  "question": "Write a python code to insert element at a given position in array."
+ },
+ "programs/dsa/d02_binary_search_tree_bst_preorder_traversal.py": {
+  "label": "DSA 2",
+  "question": "Write a program to implement binary search tree traversal operation- Preorder"
+ },
+ "programs/dsa/d03_bst_preorder_repeated_in_the_sheet.py": {
+  "label": "DSA 3",
+  "question": "Write a program to implement binary search tree traversal operation- Preorder"
+ },
+ "programs/dsa/d04_sum_of_all_odd_numbers_in_an_array.py": {
+  "label": "DSA 4",
+  "question": "Write a python code to find the sum of all odd numbers in an array."
+ },
+ "programs/dsa/d05_average_and_minimum_of_an_array.py": {
+  "label": "DSA 5",
+  "question": "Write a python code to find the average, and min number from from array."
+ },
+ "programs/dsa/d06_common_elements_of_two_arrays.py": {
+  "label": "DSA 6",
+  "question": "Write a Program to find common elements from 2 arrays."
+ },
+ "programs/dsa/d07_maximum_element_and_sum_of_odd_numbers.py": {
+  "label": "DSA 7",
+  "question": "Write a python code to find the maximum element and print the sum of odd numbers."
+ },
+ "programs/dsa/d08_fibonacci_series_of_5_numbers_using_an_array.py": {
+  "label": "DSA 8",
+  "question": "Write a python code to generate Fibonacci series up to 5 number using array elements."
+ },
+ "programs/dsa/d09_reverse_an_array.py": {
+  "label": "DSA 9",
+  "question": "Write a program to reverse the array"
+ },
+ "programs/dsa/d10_transpose_of_a_matrix_rows_become_columns.py": {
+  "label": "DSA 10",
+  "question": "Write a python code to find the transpose of a matrix."
+ },
+ "programs/dsa/d11_insert_elements_at_the_last_position_of_a_sin.py": {
+  "label": "DSA 11",
+  "question": "Write a program to insert elements at the last position of the linked list."
+ },
+ "programs/dsa/d12_sum_of_alternate_nodes_in_a_doubly_linked_lis.py": {
+  "label": "DSA 12",
+  "question": "Write a program to print sum of alternate node elements in doubly linked list."
+ },
+ "programs/dsa/d13_reverse_the_nodes_of_a_linked_list.py": {
+  "label": "DSA 13",
+  "question": "Write a program to reverse the nodes of a linked list."
+ },
+ "programs/dsa/d14_delete_nodes_whose_values_add_up_to_zero_nega.py": {
+  "label": "DSA 14",
+  "question": "Write a program to delete element from linked list whose sum is equal to zero (consider negative numbers also in LL)."
+ },
+ "programs/dsa/d15_count_the_number_of_nodes_in_a_singly_linked.py": {
+  "label": "DSA 15",
+  "question": "Write a program to count number of nodes in singly linked list."
+ },
+ "programs/dsa/d16_merge_two_sorted_singly_linked_lists.py": {
+  "label": "DSA 16",
+  "question": "Write a program to Merge Two Sorted Linked Lists"
+ },
+ "programs/dsa/d17_merge_two_sorted_doubly_linked_lists.py": {
+  "label": "DSA 17",
+  "question": "Write a program to Merge Two Sorted Doubly Linked Lists"
+ },
+ "programs/dsa/d18_stack_using_an_array_with_push_and_pop.py": {
+  "label": "DSA 18",
+  "question": "Write a program to implement stack using Array with PUSH, POP operations"
+ },
+ "programs/dsa/d19_linear_queue_using_a_linked_list.py": {
+  "label": "DSA 19",
+  "question": "Write a Program to Implement Linear Queue using linked list."
+ },
+ "programs/dsa/d20_priority_queue_smaller_number_more_important.py": {
+  "label": "DSA 20",
+  "question": "Write a Program to Implement Priority Queue"
+ },
+ "programs/dsa/d21_reverse_a_string_using_a_stack.py": {
+  "label": "DSA 21",
+  "question": "Write a Program to reverse a string using stack."
+ },
+ "programs/dsa/d22_convert_infix_expression_to_postfix.py": {
+  "label": "DSA 22",
+  "question": "Write a program to convert infix expression into postfix expression."
+ },
+ "programs/dsa/d23_binary_search_tree_create_insert_and_delete.py": {
+  "label": "DSA 23",
+  "question": "Write a program to create a binary search tree, insert, and delete an element from binary search tree."
+ },
+ "programs/dsa/d24_count_the_total_number_of_nodes_in_a_binary_t.py": {
+  "label": "DSA 24",
+  "question": "Write a program Count the total number of nodes in a binary tree."
+ },
+ "programs/dsa/d25_build_an_expression_tree_from_postfix.py": {
+  "label": "DSA 25",
+  "question": "Write a program Construct an Expression Tree from postfix expression"
+ },
+ "programs/dsa/d26_graph_using_an_adjacency_list.py": {
+  "label": "DSA 26",
+  "question": "Write a program to implement Graph using adjacency list"
+ },
+ "programs/dsa/d27_bfs_traversal_of_a_graph.py": {
+  "label": "DSA 27",
+  "question": "Write a program to perform following graph traversal operations: BFS Traversal"
+ },
+ "programs/dsa/d28_check_if_an_undirected_graph_has_a_cycle.py": {
+  "label": "DSA 28",
+  "question": "Given an undirected graph with V vertices and E edges, write a program to check whether it contains any cycle or not."
+ },
+ "programs/dsa/d29_bubble_sort.py": {
+  "label": "DSA 29",
+  "question": "Write a python program to sort an array using Bubble Sort Algorithm"
+ },
+ "programs/dsa/d30_quick_sort.py": {
+  "label": "DSA 30",
+  "question": "Write a python program to sort an array using Quick Sort Algorithm."
+ },
+ "programs/dsa/d31_count_elements_in_an_array_and_sum_them.py": {
+  "label": "DSA 31",
+  "question": "Write a program to count elements in array and print the sum of array element"
+ },
+ "programs/dsa/d32_frequency_of_each_element_in_an_array.py": {
+  "label": "DSA 32",
+  "question": "Write a python code to count frequency of each element in the array."
+ },
+ "programs/dsa/d33_merge_two_arrays_into_one.py": {
+  "label": "DSA 33",
+  "question": "Write a python code to merge two arrays into one."
+ },
+ "programs/dsa/d34_find_duplicate_elements_in_an_array.py": {
+  "label": "DSA 34",
+  "question": "Write a python code to find duplicate elements in an array"
+ },
+ "programs/dsa/d35_matrix_multiplication.py": {
+  "label": "DSA 35",
+  "question": "Write a python code for matrix multiplication."
+ },
+ "programs/dsa/d36_matrix_addition.py": {
+  "label": "DSA 36",
+  "question": "Write a python code for matrix addition."
+ },
+ "programs/dsa/d37_matrix_subtraction.py": {
+  "label": "DSA 37",
+  "question": "Write a python code for matrix subtraction."
+ },
+ "programs/dsa/d38_sum_of_diagonal_elements.py": {
+  "label": "DSA 38",
+  "question": "Write a python code to find the sum of diagonal elements."
+ },
+ "programs/dsa/d39_merge_sort.py": {
+  "label": "DSA 39",
+  "question": "Write a python program to sort an array using Merge Sort Algorithm."
+ },
+ "programs/dsa/d40_linear_search.py": {
+  "label": "DSA 40",
+  "question": "Write a python program to search and element using Linear Search Algorithm"
+ },
+ "programs/dsa/d41_in_degree_and_out_degree_of_all_vertices_dire.py": {
+  "label": "DSA 41",
+  "question": "Write a program to Find in-degree and out-degree of all vertices"
+ },
+ "programs/dsa/d42_reverse_the_elements_of_a_singly_linked_list.py": {
+  "label": "DSA 42",
+  "question": "Write a program to reverse the singly linked list elements."
+ },
+ "programs/dsa/d43_delete_a_node_from_the_beginning_of_a_singly.py": {
+  "label": "DSA 43",
+  "question": "Write a program to delete node from beginning in singly linked list."
+ },
+ "programs/dsa/d44_create_a_doubly_linked_list_and_count_its_ele.py": {
+  "label": "DSA 44",
+  "question": "Write a program to create doubly link list and return the count of elements."
+ },
+ "programs/dsa/d45_search_a_value_in_a_doubly_linked_list_and_re.py": {
+  "label": "DSA 45",
+  "question": "Write a program to create a doubly linked list and search a value in it and return its position."
+ },
+ "programs/dsa/d46_insertion_and_deletion_in_a_singly_linked_lis.py": {
+  "label": "DSA 46",
+  "question": "Write a program for Insertion and Deletion in Singly Linked List"
+ },
+ "programs/dsa/d47_insert_a_node_at_a_specific_position_in_a_sin.py": {
+  "label": "DSA 47",
+  "question": "Write a program to Insert at Specific Position"
+ },
+ "programs/dsa/d48_delete_from_the_beginning_and_from_the_end_of.py": {
+  "label": "DSA 48",
+  "question": "Write a program to Delete from Beginning and from end in DLL"
+ },
+ "programs/dsa/d49_linear_queue_using_an_array.py": {
+  "label": "DSA 49",
+  "question": "Write a Program to Implement Linear Queue using Array."
+ },
+ "programs/dsa/d50_circular_queue_using_an_array.py": {
+  "label": "DSA 50",
+  "question": "Write a Program to Implement Circular Queue"
+ },
+ "programs/dsa/d51_stack_using_a_linked_list.py": {
+  "label": "DSA 51",
+  "question": "Write a Program to Implement Stack using Linked List"
+ },
+ "programs/dsa/d52_check_balanced_parentheses_using_a_stack.py": {
+  "label": "DSA 52",
+  "question": "Write a Program to check for balanced parentheses by using Stacks"
+ },
+ "programs/dsa/d53_create_a_bst_and_delete_an_element_root_case.py": {
+  "label": "DSA 53",
+  "question": "Write a program to create a binary search tree, and delete an element from binary search tree."
+ },
+ "programs/dsa/d54_bst_postorder_traversal_left_right_root.py": {
+  "label": "DSA 54",
+  "question": "Write a program to implement binary search tree traversal operation- postorder"
+ },
+ "programs/dsa/d55_bst_inorder_preorder_and_postorder_traversals.py": {
+  "label": "DSA 55",
+  "question": "Write a program to implement binary search tree traversal operations- In order, Preorder and Post order"
+ },
+ "programs/dsa/d56_height_depth_of_a_binary_tree.py": {
+  "label": "DSA 56",
+  "question": "Write a program to Find the height (or depth) of a binary tree"
+ },
+ "programs/dsa/d57_dfs_traversal_of_a_graph.py": {
+  "label": "DSA 57",
+  "question": "Write a program to perform following graph traversal operations: DFS Traversal"
+ },
+ "programs/dsa/d58_graph_using_an_adjacency_matrix.py": {
+  "label": "DSA 58",
+  "question": "Write a program to implement Graph using adjacency matrix"
+ },
+ "programs/dsa/d59_binary_search_on_a_sorted_array.py": {
+  "label": "DSA 59",
+  "question": "Write a python program to sort an array using Binary Search Algorithm"
+ },
+ "programs/dsa/d60_remove_duplicates_from_a_sorted_linked_list.py": {
+  "label": "DSA 60",
+  "question": "Write a program to Remove duplicate element from given sorted Linked List:SLL: 3->3 >4->5"
+ }
+}

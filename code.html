@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Code</title>
+  <style>
+    body { margin: 0; background: #fff; }
+    pre { margin: 0; padding: 16px; font: 15px/1.5 Consolas, "Courier New", monospace; white-space: pre; }
+  </style>
+</head>
+<body>
+<pre id="code"></pre>
+<script>
+  const file = new URLSearchParams(location.search).get("file");
+  document.title = file || "Code";
+  fetch("programs.json")
+    .then(r => r.json())
+    .then(list => {
+      const p = list.find(x => x.file === file);
+      document.getElementById("code").textContent = p ? p.code : "Program not found";
+    });
+</script>
+</body>
+</html>

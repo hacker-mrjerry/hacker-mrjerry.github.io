@@ -1,0 +1,9 @@
+body { font-family: Arial, sans-serif; max-width: 900px; margin: 30px auto; padding: 0 16px; color: #222; }
+h1 { font-size: 24px; }
+#q { width: 100%; padding: 12px; font-size: 16px; box-sizing: border-box; border: 1px solid #aaa; border-radius: 6px; }
+#statusLine { color: #555; font-size: 14px; margin: 10px 0; }
+.result { border-bottom: 1px solid #eee; padding: 10px 0; }
+.result a { color: #0645ad; text-decoration: none; font-size: 16px; line-height: 1.5; }
+.result a:hover { text-decoration: underline; }
+.label { font-size: 12px; color: #888; margin-top: 3px; }
+mark { background: #ffe066; }
